@@ -1,0 +1,13 @@
+interface:
+  display_name: VFL 评审
+  short_description: 执行 VFL 内部一致性与有资料支撑的规格评审，提供可追溯发现
+  default_prompt: 请使用 $vfl-reviewer 检查这份 VFL，并明确实际检查范围与尚未确认的问题。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

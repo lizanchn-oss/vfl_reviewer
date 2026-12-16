@@ -1,0 +1,98 @@
+[
+  {
+    "rows": 5000,
+    "simulator": true,
+    "real_opencode": false,
+    "model_called": false,
+    "source_unchanged": true,
+    "seconds": 8.559,
+    "distinct_session_ids": 246,
+    "probes": 4,
+    "batches": 242,
+    "resumed_after": 2,
+    "peak_stdin_bytes": 41391,
+    "coverage": {
+      "local": {
+        "blocked": 0,
+        "max_bytes": 27243,
+        "reused": 0,
+        "reviewed": 5123,
+        "total": 5123
+      },
+      "pair": {
+        "blocked": 0,
+        "max_bytes": 46739,
+        "reused": 0,
+        "reviewed": 40052,
+        "total": 40052
+      }
+    },
+    "retrieval_limits": 20114,
+    "declared_review_complete": false,
+    "profile": "16k"
+  },
+  {
+    "rows": 5000,
+    "simulator": true,
+    "real_opencode": false,
+    "model_called": false,
+    "source_unchanged": true,
+    "seconds": 6.919,
+    "distinct_session_ids": 165,
+    "probes": 4,
+    "batches": 161,
+    "resumed_after": 2,
+    "peak_stdin_bytes": 60852,
+    "coverage": {
+      "local": {
+        "blocked": 0,
+        "max_bytes": 39796,
+        "reused": 0,
+        "reviewed": 5123,
+        "total": 5123
+      },
+      "pair": {
+        "blocked": 0,
+        "max_bytes": 68726,
+        "reused": 0,
+        "reviewed": 40052,
+        "total": 40052
+      }
+    },
+    "retrieval_limits": 20114,
+    "declared_review_complete": false,
+    "profile": "24k"
+  },
+  {
+    "rows": 5000,
+    "simulator": true,
+    "real_opencode": false,
+    "model_called": false,
+    "source_unchanged": true,
+    "seconds": 6.201,
+    "distinct_session_ids": 126,
+    "probes": 4,
+    "batches": 122,
+    "resumed_after": 2,
+    "peak_stdin_bytes": 80411,
+    "coverage": {
+      "local": {
+        "blocked": 0,
+        "max_bytes": 52294,
+        "reused": 0,
+        "reviewed": 5123,
+        "total": 5123
+      },
+      "pair": {
+        "blocked": 0,
+        "max_bytes": 90829,
+        "reused": 0,
+        "reviewed": 40052,
+        "total": 40052
+      }
+    },
+    "retrieval_limits": 20114,
+    "declared_review_complete": false,
+    "profile": "32k"
+  }
+]
