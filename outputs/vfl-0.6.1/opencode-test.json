@@ -1,0 +1,31 @@
+{
+  "rows": 5000,
+  "simulator": true,
+  "real_opencode": false,
+  "model_called": false,
+  "source_unchanged": true,
+  "seconds": 12.12,
+  "distinct_session_ids": 493,
+  "probes": 4,
+  "batches": 489,
+  "resumed_after": 2,
+  "peak_stdin_bytes": 21766,
+  "coverage": {
+    "local": {
+      "blocked": 0,
+      "max_bytes": 14744,
+      "reused": 0,
+      "reviewed": 5123,
+      "total": 5123
+    },
+    "pair": {
+      "blocked": 0,
+      "max_bytes": 24569,
+      "reused": 0,
+      "reviewed": 40052,
+      "total": 40052
+    }
+  },
+  "retrieval_limits": 20114,
+  "declared_review_complete": false
+}

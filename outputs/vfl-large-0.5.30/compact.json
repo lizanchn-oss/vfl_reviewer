@@ -1,0 +1,87 @@
+[
+  {
+    "physical_rows": 5000,
+    "testpoints": 4997,
+    "input_limit_bytes": null,
+    "branch_export_bytes": {
+      "total": 1845465,
+      "maximum": 118355
+    },
+    "branch_record_arrays_bytes": {
+      "total": 1773723,
+      "maximum": 113793
+    },
+    "branch_compact_record_view_bytes": {
+      "total": 1202057,
+      "maximum": 77184
+    },
+    "branch_primary_id_body_bytes": {
+      "total": 346327,
+      "maximum": 22248
+    },
+    "branch_primary_records": {
+      "total": 5123,
+      "maximum": 329
+    },
+    "branch_simulated_result_bytes": {
+      "total": 808298,
+      "maximum": 51838
+    },
+    "branch_splits": 0,
+    "task_count": 521,
+    "by_kind": {
+      "branch": {
+        "count": 16,
+        "states": {
+          "complete": 16
+        },
+        "packet_bytes": {
+          "total": 1840840,
+          "maximum": 118066
+        },
+        "primary_records": {
+          "total": 5123,
+          "maximum": 329
+        }
+      },
+      "topic": {
+        "count": 504,
+        "states": {
+          "pending": 504
+        },
+        "packet_bytes": {
+          "total": 9543391,
+          "maximum": 35154
+        },
+        "primary_records": {
+          "total": 20273,
+          "maximum": 80
+        }
+      },
+      "supplement": {
+        "count": 1,
+        "states": {
+          "pending": 1
+        },
+        "packet_bytes": {
+          "total": 1325,
+          "maximum": 1325
+        },
+        "primary_records": {
+          "total": 1,
+          "maximum": 1
+        }
+      }
+    },
+    "unique_primary_records": 5123,
+    "total_primary_appearances": 25397,
+    "max_appearances": 6,
+    "oversized_groups": 4,
+    "candidate_pairs": 40084,
+    "unscheduled_candidates": 34,
+    "retrieval_gaps": 20152,
+    "worker_md_bytes": 7779,
+    "layout_summary_bytes": 1931,
+    "full_layout_bytes": 256570
+  }
+]

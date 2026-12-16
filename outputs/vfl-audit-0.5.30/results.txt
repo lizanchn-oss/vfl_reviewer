@@ -1,0 +1,7 @@
+PASS valid_two_sided_control declared_review_complete=True
+FAIL reject_missing_stages index_coverage_ratio=0.0, declared_review_complete=True
+FAIL recover_failed_preflight scope_notes corrected, retry rejected: apply-answer-batch is only available during 4.4
+FAIL reject_one_sided_id_only declared_review_complete=True, P1 evidence=['TP_0']
+FAIL recover_out_of_order_pages index-page 3 was already read; do not repeat the page
+FAIL nested_condition opposite reset conditions classified as same
+5 of 6 checks failed

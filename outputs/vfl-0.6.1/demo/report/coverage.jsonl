@@ -1,0 +1,17 @@
+{"batch":"f985de151803bda2b1a2","error":null,"issues":[],"keys":["R000001"],"kind":"local","origin":"demo","state":"done","unit":"R000001"}
+{"batch":"f985de151803bda2b1a2","error":null,"issues":[],"keys":["R000002"],"kind":"local","origin":"demo","state":"done","unit":"R000002"}
+{"batch":"f985de151803bda2b1a2","error":null,"issues":[],"keys":["R000003"],"kind":"local","origin":"demo","state":"done","unit":"R000003"}
+{"batch":"f985de151803bda2b1a2","error":null,"issues":[],"keys":["R000004"],"kind":"local","origin":"demo","state":"done","unit":"R000004"}
+{"batch":"f985de151803bda2b1a2","error":null,"issues":[],"keys":["R000005"],"kind":"local","origin":"demo","state":"done","unit":"R000005"}
+{"batch":"f985de151803bda2b1a2","error":null,"issues":[],"keys":["R000006"],"kind":"local","origin":"demo","state":"done","unit":"R000006"}
+{"batch":"f985de151803bda2b1a2","error":null,"issues":[],"keys":["R000007"],"kind":"local","origin":"demo","state":"done","unit":"R000007"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000003","R000004"],"kind":"pair","origin":"demo","state":"done","unit":"P000001"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[{"reason":"【合成回执】MODE=1 时，对 DMA_CTRL 写入权限同时规定允许和禁止。请核对适用条件。","refs":["R000003","R000007"],"status":"definite","type":"conflict","unit":"P000002"}],"keys":["R000003","R000007"],"kind":"pair","origin":"demo","state":"done","unit":"P000002"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000003","R000005"],"kind":"pair","origin":"demo","state":"done","unit":"P000003"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000003","R000006"],"kind":"pair","origin":"demo","state":"done","unit":"P000004"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000004","R000005"],"kind":"pair","origin":"demo","state":"done","unit":"P000005"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000004","R000006"],"kind":"pair","origin":"demo","state":"done","unit":"P000006"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000004","R000007"],"kind":"pair","origin":"demo","state":"done","unit":"P000007"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000005","R000006"],"kind":"pair","origin":"demo","state":"done","unit":"P000008"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000005","R000007"],"kind":"pair","origin":"demo","state":"done","unit":"P000009"}
+{"batch":"25c65d457a8517d28df9","error":null,"issues":[],"keys":["R000006","R000007"],"kind":"pair","origin":"demo","state":"done","unit":"P000010"}
