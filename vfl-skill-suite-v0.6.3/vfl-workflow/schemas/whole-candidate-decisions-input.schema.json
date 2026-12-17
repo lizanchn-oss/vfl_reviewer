@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "whole-candidate-decisions-input/1",
+  "title": "Whole Candidate Decisions Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "additional_candidates", "decisions", "findings"],
+  "properties": {
+    "schema_version": {"const": "whole-candidate-decisions-input/1"},
+    "additional_candidates": {"$ref": "whole-candidate-ledger-input.schema.json#/$defs/candidates"},
+    "decisions": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {"type": "object", "additionalProperties": false, "required": ["candidate_key", "disposition"], "properties": {"candidate_key": {"type": "string", "minLength": 1}, "disposition": {"const": "IGNORE"}}},
+          {"type": "object", "additionalProperties": false, "required": ["candidate_key", "disposition", "finding_key"], "properties": {"candidate_key": {"type": "string", "minLength": 1}, "disposition": {"enum": ["REPORT", "PENDING"]}, "finding_key": {"type": "string", "minLength": 1}}}
+        ]
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["finding_key", "type", "status", "priority", "record_keys", "context_record_keys", "reason"],
+        "properties": {
+          "finding_key": {"type": "string", "minLength": 1},
+          "type": {"type": "string", "minLength": 1},
+          "status": {"enum": ["definite", "suspected", "pending_review"]},
+          "priority": {"enum": ["P1", "P2", "P3", null]},
+          "record_keys": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+          "context_record_keys": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+          "reason": {"type": "string", "minLength": 1, "maxLength": 64}
+        }
+      }
+    }
+  }
+}

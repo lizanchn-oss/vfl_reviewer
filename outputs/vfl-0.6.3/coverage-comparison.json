@@ -1,0 +1,70 @@
+{
+  "header_sha256_identical_0530_062_063": {
+    "vfl-structure-parser/references/header-baseline.md": "7b3c3dd62580cefca3022a3a46174787e763250bba7283ca124b662c286181ca",
+    "vfl-workflow/scripts/vfl_data.py": "96493895e4e4d840c9088e47e045da93f323bc9219d3f8fe7cb9c24cc787c7c5",
+    "vfl-workflow/scripts/vfl_excel.py": "79a6d116087108537553676a93801f2b337ba89d7a351c9ea9540489ab2cd814"
+  },
+  "base_index_identical_062_063": true,
+  "acp_5000": [
+    {
+      "profile": "16k",
+      "usage": "simulated",
+      "sessions_started": 57,
+      "process_prompts": 260,
+      "worker_processes": 1,
+      "base_batches": 242,
+      "planned_batches": 244,
+      "added_pct": 0.826,
+      "base_unit_sha256": "97563f104f7291b3b694dec315ca445580ba0bdcbfc1976ae7edc209dbf98f58",
+      "added_pairs": 400,
+      "topk_still_outside": 78534
+    },
+    {
+      "profile": "16k",
+      "usage": "no-usage",
+      "sessions_started": 87,
+      "process_prompts": 260,
+      "worker_processes": 1,
+      "base_batches": 242,
+      "planned_batches": 244,
+      "added_pct": 0.826,
+      "base_unit_sha256": "97563f104f7291b3b694dec315ca445580ba0bdcbfc1976ae7edc209dbf98f58",
+      "added_pairs": 400,
+      "topk_still_outside": 78534
+    },
+    {
+      "profile": "24k",
+      "usage": "simulated",
+      "sessions_started": 40,
+      "process_prompts": 173,
+      "worker_processes": 1,
+      "base_batches": 161,
+      "planned_batches": 162,
+      "added_pct": 0.621,
+      "base_unit_sha256": "97563f104f7291b3b694dec315ca445580ba0bdcbfc1976ae7edc209dbf98f58",
+      "added_pairs": 400,
+      "topk_still_outside": 78534
+    },
+    {
+      "profile": "32k",
+      "usage": "simulated",
+      "sessions_started": 35,
+      "process_prompts": 133,
+      "worker_processes": 1,
+      "base_batches": 122,
+      "planned_batches": 123,
+      "added_pct": 0.82,
+      "base_unit_sha256": "97563f104f7291b3b694dec315ca445580ba0bdcbfc1976ae7edc209dbf98f58",
+      "added_pairs": 400,
+      "topk_still_outside": 78534
+    }
+  ],
+  "mixed_5000": {
+    "old_zip_units": 31205,
+    "old_unit_hash": "639f345559b8a2dc8c0a89854d8c94a18ae0b722a2336e6e74a1df9e00fb691a",
+    "old_pairs": 26082,
+    "base_batches": 172,
+    "new_batches": 175,
+    "old_pair_prefix_identical": true
+  }
+}
