@@ -1,0 +1,14 @@
+vfl-generator
+Skill is valid!
+vfl-reviewer
+Skill is valid!
+vfl-reviser
+Skill is valid!
+vfl-structure-parser
+Skill is valid!
+vfl-workflow
+Skill is valid!
+PASS portable skill 300 rows, partial, written, started, final, no host binary
+PASS original 0.5.30, 0.6.4 and 0.6.5 header files and adapters identical; index identical; packet and recall modules unchanged except version
+PASS 300-row report data, 14 simulated findings, source coordinates, JS syntax
+PASS 7 unchanged baseline and final endpoint sets, old vs new ZIP

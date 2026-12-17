@@ -1,0 +1,9 @@
+系统内存估算已用 30.8/48.0 GiB（64.1%），可用 17.23 GiB，本次 Python 进程峰值 50.9 MiB。当前并发额度 3/3 组（内存充足）。以下按当前可用内存估算。
+Default native estimate (initial review only) {"auto_profile": true, "packets": 3, "rows": 300, "original_batches": 13, "parallel": 3, "sizing": "small", "planned_batches": 6, "configured_cap": 3, "waves": 1, "groups": 3, "blocked": 0, "first_wave_groups": 3}
+Confirmed records 306 candidate pairs 1911 retrieval limits 899
+profile local_jobs pair_jobs total_jobs blocked peak_request_bytes base added extra_pairs waiting_high_risk
+batch-profile-wide 5 26 31 0 23641 31 0 26 0
+glm-200k-8k 4 19 23 0 31494 23 0 15 0
+glm-200k-16k 3 10 13 0 54989 13 0 26 0
+glm-200k-24k 2 7 9 0 50976 9 0 26 0
+glm-200k-32k 2 5 7 0 72958 7 0 26 0

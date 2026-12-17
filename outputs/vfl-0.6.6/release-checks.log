@@ -1,0 +1,32 @@
+vfl-generator
+Skill is valid!
+vfl-reviewer
+Skill is valid!
+vfl-reviser
+Skill is valid!
+vfl-structure-parser
+Skill is valid!
+vfl-workflow
+Skill is valid!
+PASS identical 0.5.30, 0.6.5, 0.6.6 vfl-structure-parser/references/header-baseline.md 7b3c3dd62580cefca3022a3a46174787e763250bba7283ca124b662c286181ca
+PASS identical 0.5.30, 0.6.5, 0.6.6 vfl-workflow/scripts/vfl_data.py 96493895e4e4d840c9088e47e045da93f323bc9219d3f8fe7cb9c24cc787c7c5
+PASS identical 0.5.30, 0.6.5, 0.6.6 vfl-workflow/scripts/vfl_excel.py 79a6d116087108537553676a93801f2b337ba89d7a351c9ea9540489ab2cd814
+PASS identical except version vfl-workflow/scripts/vfl_index.py
+PASS identical except version vfl-workflow/scripts/vfl_packets.py
+PASS identical except version vfl-workflow/scripts/vfl_recall.py
+PASS identical except version vfl-workflow/scripts/vfl_parallel.py
+PASS identical except version vfl-workflow/scripts/vfl_small.py
+PASS manifest and CRC vfl-skill-suite-v0.6.6.zip 81
+PASS manifest and CRC vfl-skill-suite-v0.6.6-skills-only.zip 77
+{'status': 'passed', 'records': 306, 'findings': 14, 'checks': ['JSON round-trip', 'view mapping', 'source and finding counts'], 'problem_count': 14, 'source_cells': 920, 'browser_interaction': 'not_checked'}
+PASS JS syntax
+PASS embedded memory summary {'holds': 0, 'max_issued': 3, 'minimum_available_mib': 17491, 'peak_used_pct': 64.4, 'samples': 2, 'throttled': 0}
+PASS 100 codeagent 4 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 2, 'probe': 1, 'review': 2} 2
+PASS 200 codeagent 4 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 2, 'probe': 1, 'review': 2} 2
+PASS 250 codeagent 5 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 2, 'probe': 1, 'review': 3} 3
+PASS 300 codeagent 6 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 2, 'probe': 1, 'review': 3} 3
+PASS 300 opencode 6 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 2, 'probe': 1, 'review': 3} 3
+PASS 500 codeagent 15 {'audit': 1, 'probe': 1, 'review': 2} {'audit': 2, 'probe': 1, 'review': 6} 3
+PASS 5000 codeagent 175 {'audit': 4, 'probe': 1, 'review': 21} {'audit': 10, 'probe': 1, 'review': 62} 3
+PASS native subset 28
+PASS stress replay 5000 identical
