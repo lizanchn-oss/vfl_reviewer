@@ -1,0 +1,17 @@
+{"batch":"d0866a334028966c3e62","error":null,"issues":[],"keys":["R000001"],"kind":"local","origin":"native","state":"done","unit":"R000001"}
+{"batch":"d0866a334028966c3e62","error":null,"issues":[],"keys":["R000002"],"kind":"local","origin":"native","state":"done","unit":"R000002"}
+{"batch":"d0866a334028966c3e62","error":null,"issues":[],"keys":["R000003"],"kind":"local","origin":"native","state":"done","unit":"R000003"}
+{"batch":"d0866a334028966c3e62","error":null,"issues":[],"keys":["R000004"],"kind":"local","origin":"native","state":"done","unit":"R000004"}
+{"batch":"d0866a334028966c3e62","error":null,"issues":[],"keys":["R000005"],"kind":"local","origin":"native","state":"done","unit":"R000005"}
+{"batch":"d0866a334028966c3e62","error":null,"issues":[{"reason":"父级为总线访问，TP_3 仅检查 DMA_DONE 置位后上报完成中断，未说明与总线事务的关系。请确认该中断检查是否属于此分组。","refs":["R000006","R000002"],"status":"pending_review","type":"mismatch","unit":"R000006"}],"keys":["R000006"],"kind":"local","origin":"native","state":"done","unit":"R000006"}
+{"batch":"d0866a334028966c3e62","error":null,"issues":[{"reason":"同一总线访问分组下，MODE=1 时 TP_0 要求允许写入 DMA_CTRL，TP_4 要求禁止写入，写权限预期互斥。","refs":["R000007","R000003"],"status":"definite","type":"conflict","unit":"R000007"}],"keys":["R000007"],"kind":"local","origin":"native","state":"done","unit":"R000007"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000004","R000007"],"kind":"pair","origin":"native","state":"done","unit":"P000007"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000003","R000005"],"kind":"pair","origin":"native","state":"done","unit":"P000003"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000003","R000006"],"kind":"pair","origin":"native","state":"done","unit":"P000004"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000004","R000005"],"kind":"pair","origin":"native","state":"done","unit":"P000005"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000004","R000006"],"kind":"pair","origin":"native","state":"done","unit":"P000006"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000005","R000006"],"kind":"pair","origin":"native","state":"done","unit":"P000008"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000005","R000007"],"kind":"pair","origin":"native","state":"done","unit":"P000009"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000006","R000007"],"kind":"pair","origin":"native","state":"done","unit":"P000010"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[],"keys":["R000003","R000004"],"kind":"pair","origin":"native","state":"done","unit":"P000001"}
+{"batch":"b30e19f9f147597837e9","error":null,"issues":[{"reason":"同属 DMA 控制器的总线访问，MODE=1 时 TP_0 允许写入 DMA_CTRL，TP_4 禁止写入同一寄存器，两项预期互斥。","refs":["R000003","R000007"],"status":"definite","type":"conflict","unit":"P000002"}],"keys":["R000003","R000007"],"kind":"pair","origin":"native","state":"done","unit":"P000002"}

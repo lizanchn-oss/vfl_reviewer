@@ -1,0 +1,130 @@
+{
+  "rows": 661,
+  "simulated": true,
+  "source_unchanged": true,
+  "unique_accepted": 5577,
+  "coverage": {
+    "local": {
+      "blocked": 0,
+      "max_bytes": 45103,
+      "reused": 0,
+      "reviewed": 676,
+      "total": 676
+    },
+    "pair": {
+      "blocked": 0,
+      "max_bytes": 76967,
+      "reused": 0,
+      "reviewed": 4401,
+      "total": 4401
+    }
+  },
+  "pair_hash": "f6aa7c5346f69471b5bef7f9da3b176edf0715e2b705c438783d355b5df0f6d8",
+  "performance": {
+    "accepted_parts": 133,
+    "accepted_units": 5577,
+    "attempted_parts": 135,
+    "disagreement_classes": {},
+    "elapsed_s": 0.33,
+    "failed_parts": {
+      "invalid": 1,
+      "missing": 1
+    },
+    "file_peak_overlap": null,
+    "host_metrics": {
+      "completion_tokens": null,
+      "groups": 0,
+      "prompt_tokens": null,
+      "queued_ms": null,
+      "runtime_ms": null
+    },
+    "observed_groups": 0,
+    "phases": {
+      "audit": {
+        "attempted_packets": 4,
+        "dispatch_span_s": 0.05
+      },
+      "review": {
+        "attempted_packets": 20,
+        "dispatch_span_s": 0.253
+      }
+    },
+    "queue": {
+      "done": 22,
+      "partial": 2
+    },
+    "reply_bytes": 12901,
+    "request_bytes": 933059,
+    "retry_packets": 3,
+    "sample_methods": {
+      "blind": 2
+    },
+    "sampled_units": 500,
+    "units_per_wall_min": 1025818.67
+  },
+  "memory": {
+    "holds": 2,
+    "max_issued": 14,
+    "minimum_available_mib": 819,
+    "peak_assigned": 14,
+    "peak_used_pct": 95.0,
+    "samples": 6,
+    "throttled": 3
+  },
+  "trace": [
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 14,
+      "limit": 14,
+      "available_mib": 8000,
+      "message": "661 行，第 1 轮初审，将同时派发 14 组。初审已校验 0/19 批。系统内存估算已用 8.2/16.0 GiB（51.2%），可用 7.81 GiB。在途 0 组，可新增 14 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 13,
+      "issued": 6,
+      "limit": 6,
+      "available_mib": 4200,
+      "message": "661 行，第 2 轮初审，将同时派发 6 组。初审已校验 13/19 批。有 1 段未通过，已保留其余有效回执。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 6 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "audit",
+      "done": 19,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 1000,
+      "message": "初审已校验 19/19 批，复评已校验 0/2 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。系统内存估算已用 15.0/16.0 GiB（93.9%），可用 0.98 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "audit",
+      "done": 19,
+      "issued": 2,
+      "limit": 20,
+      "available_mib": 12200,
+      "message": "661 行，第 3 轮独立复评，将同时派发 2 组。初审已校验 19/19 批，复评已校验 0/2 批。系统内存估算已用 4.1/16.0 GiB（25.5%），可用 11.91 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "audit",
+      "done": 19,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 819,
+      "message": "初审已校验 19/19 批，复评已校验 1/2 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。系统内存估算已用 15.2/16.0 GiB（95.0%），可用 0.80 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "audit",
+      "done": 19,
+      "issued": 2,
+      "limit": 11,
+      "available_mib": 6500,
+      "message": "661 行，第 4 轮独立复评，将同时派发 2 组。初审已校验 19/19 批，复评已校验 1/2 批。系统内存估算已用 9.7/16.0 GiB（60.3%），可用 6.35 GiB。在途 0 组，可新增 11 组，上限 20 组（内存预算限流）。"
+    }
+  ]
+}

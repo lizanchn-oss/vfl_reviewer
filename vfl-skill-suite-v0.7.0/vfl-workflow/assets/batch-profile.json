@@ -1,0 +1,12 @@
+{
+  "context_tokens": 32768,
+  "reserved_tokens": 6144,
+  "output_tokens": 4096,
+  "input_bytes": 24576,
+  "local_items": 32,
+  "pair_items": 20,
+  "output_per_item": 112,
+  "model": "offline",
+  "timeout": 180,
+  "retries": 1
+}

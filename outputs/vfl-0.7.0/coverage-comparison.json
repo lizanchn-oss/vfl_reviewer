@@ -1,0 +1,63 @@
+{
+  "header_hashes": {
+    "vfl-structure-parser/references/header-baseline.md": "7b3c3dd62580cefca3022a3a46174787e763250bba7283ca124b662c286181ca",
+    "vfl-workflow/scripts/vfl_data.py": "96493895e4e4d840c9088e47e045da93f323bc9219d3f8fe7cb9c24cc787c7c5",
+    "vfl-workflow/scripts/vfl_excel.py": "79a6d116087108537553676a93801f2b337ba89d7a351c9ea9540489ab2cd814"
+  },
+  "comparisons": [
+    {
+      "rows": 100,
+      "host": "codeagent",
+      "unchanged_base_sha256": "0f882ab53c502e02424f15d162f5f004b83dd1b24da88285983b95a1a2290b7e",
+      "unchanged_all_pairs_sha256": "968df6a1a191931251af4a895ccc604dfbc2f509cb899cad22c0f8d09a38f969"
+    },
+    {
+      "rows": 200,
+      "host": "codeagent",
+      "unchanged_base_sha256": "f120fec4d6e71f467cdd91fcff06b3dc3dbc9bc1681e111ded3fc9e1af62252c",
+      "unchanged_all_pairs_sha256": "4dae9964a823356ed4e8647cae61c38cb3d0c414f44a4c5313d96d39efa34d14"
+    },
+    {
+      "rows": 250,
+      "host": "codeagent",
+      "unchanged_base_sha256": "f48f03c4be9bc00e3cc7060ac1d8cff78458ea7232252b37d3e0c0abed461003",
+      "unchanged_all_pairs_sha256": "6799452edfbd122a368c28c7f6546fc2c604461aa8f0262f3c2b076f3eb8a7f4"
+    },
+    {
+      "rows": 300,
+      "host": "codeagent",
+      "unchanged_base_sha256": "0f515be64c468456b0f4b88af7f1baff4c3017b2e27a1ab80e572efa06321572",
+      "unchanged_all_pairs_sha256": "eb5216728cd679ba639020c5dcb685c27d05c1d84bf41584bcced268a713b3bf"
+    },
+    {
+      "rows": 300,
+      "host": "opencode",
+      "unchanged_base_sha256": "0f515be64c468456b0f4b88af7f1baff4c3017b2e27a1ab80e572efa06321572",
+      "unchanged_all_pairs_sha256": "eb5216728cd679ba639020c5dcb685c27d05c1d84bf41584bcced268a713b3bf"
+    },
+    {
+      "rows": 500,
+      "host": "codeagent",
+      "unchanged_base_sha256": "648d1637cd7efeeab287e9e2d28fd47ec0db78939ae84f18263acf649c3db1a1",
+      "unchanged_all_pairs_sha256": "83dcd809780c2bbe3c50585fe8a4f6192d5f6fad4fcde6c17f819e2cfdcfae28"
+    },
+    {
+      "rows": 661,
+      "host": "codeagent",
+      "unchanged_base_sha256": "6824d2db5cb19a9cf47c1ea515373d025bbf61100320028281f6ea2174049ef8",
+      "unchanged_all_pairs_sha256": "f6aa7c5346f69471b5bef7f9da3b176edf0715e2b705c438783d355b5df0f6d8"
+    },
+    {
+      "rows": 661,
+      "host": "opencode",
+      "unchanged_base_sha256": "6824d2db5cb19a9cf47c1ea515373d025bbf61100320028281f6ea2174049ef8",
+      "unchanged_all_pairs_sha256": "f6aa7c5346f69471b5bef7f9da3b176edf0715e2b705c438783d355b5df0f6d8"
+    },
+    {
+      "rows": 5000,
+      "host": "codeagent",
+      "unchanged_base_sha256": "639f345559b8a2dc8c0a89854d8c94a18ae0b722a2336e6e74a1df9e00fb691a",
+      "unchanged_all_pairs_sha256": "5d8b164e5d1971fab462e4e37d292aaaf2b6d56e804e5963f4080fb1f2bc5f19"
+    }
+  ]
+}
