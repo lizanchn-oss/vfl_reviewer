@@ -1,0 +1,88 @@
+{
+  "tool": "vfl_diagnose/0.7.2",
+  "version": "0.7.0",
+  "read_only": true,
+  "model_called": false,
+  "source": "residual_files",
+  "historical_failures": {
+    "missing": 2
+  },
+  "error_segments": {
+    "MISSING": 2
+  },
+  "errors": {
+    "MISSING": 2
+  },
+  "recovery": {
+    "valid_units_in_failed_attempts": 0,
+    "remaining_unit_attempts": 17,
+    "historically_reaccepted_attempts": 17,
+    "without_later_acceptance_attempts": 0
+  },
+  "phases": {
+    "review": {
+      "attempts": 2,
+      "historical_pass": 2
+    },
+    "audit": {
+      "attempts": 4,
+      "historical_failed": 2,
+      "historical_pass": 2
+    }
+  },
+  "totals": {
+    "repeated_unit_attempts": 17,
+    "attempted_units": 51,
+    "segments": 6
+  },
+  "unique_phase_units": 34,
+  "max_attempts_per_unit": 2,
+  "group_return_s": {
+    "count": 6,
+    "p50": 50.09,
+    "p90": 14868.28,
+    "max": 14868.28
+  },
+  "sample_methods": {
+    "risk": 2
+  },
+  "text_anomaly": {
+    "raw_issues": 0,
+    "distinct_primary_keys": 0,
+    "distinct_evidence_sets": 0,
+    "repeated_evidence_sets": 0
+  },
+  "guidance": {
+    "MISSING": "上次未收到回执。每段立即写至指定路径。"
+  },
+  "failed_segments": [
+    {
+      "group": "g6a5b1fb861f7359c",
+      "part": "412aad65a6df321be103",
+      "phase": "audit",
+      "size": 7,
+      "valid": 0,
+      "errors": [
+        {
+          "code": "MISSING"
+        }
+      ],
+      "historically_rejected": 7,
+      "later_accepted": 7
+    },
+    {
+      "group": "g4171b7d33ed7477a",
+      "part": "3449e9066511c85ff56a",
+      "phase": "audit",
+      "size": 10,
+      "valid": 0,
+      "errors": [
+        {
+          "code": "MISSING"
+        }
+      ],
+      "historically_rejected": 10,
+      "later_accepted": 10
+    }
+  ]
+}

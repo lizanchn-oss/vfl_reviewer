@@ -1,0 +1,21 @@
+{"simulated_workers": true, "action": "delegate", "user_update": "先用一组模拟数据验证子代理的读写和判断能力，尚未读取业务表。系统内存估算已用 33.1/48.0 GiB（69.1%），可用 14.85 GiB，本次 Python 进程峰值 41.0 MiB。在途 0 组，可新增 1 组，上限 1 组（并发上限）。"}
+{"simulated_workers": true, "action": "progress", "user_update": "合成自检已准备，尚未收到回执。系统内存估算已用 33.2/48.0 GiB（69.1%），可用 14.84 GiB，本次 Python 进程峰值 40.8 MiB。"}
+{"simulated_workers": true, "action": "progress", "user_update": "合成自检已写回，等待校验。系统内存估算已用 33.2/48.0 GiB（69.1%），可用 14.83 GiB，本次 Python 进程峰值 40.8 MiB。"}
+{"simulated_workers": true, "action": "progress", "user_update": "合成自检已写回，等待校验。系统内存估算已用 33.1/48.0 GiB（69.0%），可用 14.90 GiB，本次 Python 进程峰值 40.7 MiB。"}
+{"simulated_workers": true, "action": "delegate", "user_update": "661 行，第 1 轮初审，将同时派发 20 组。初审已校验 0/19 批。系统内存估算已用 33.2/48.0 GiB（69.2%），可用 14.77 GiB，本次 Python 进程峰值 65.6 MiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 1 轮，初审已校验 0/19 批，复评已校验 0/0 批，所列任务已写 0/80 段。已记录启动 20 组。系统内存估算已用 33.2/48.0 GiB（69.2%），可用 14.79 GiB，本次 Python 进程峰值 41.6 MiB。在途 20 组，上次新增 20 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 1 轮，初审已校验 0/19 批，复评已校验 0/0 批，所列任务已写 4/80 段。已写回待校验 1 组，已记录启动 19 组。系统内存估算已用 33.2/48.0 GiB（69.2%），可用 14.79 GiB，本次 Python 进程峰值 41.7 MiB。在途 20 组，上次新增 20 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 1 轮，初审已校验 0/19 批，复评已校验 0/0 批，所列任务已写 80/80 段。已写回待校验 20 组。系统内存估算已用 33.2/48.0 GiB（69.2%），可用 14.78 GiB，本次 Python 进程峰值 41.6 MiB。在途 20 组，上次新增 20 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "delegate", "user_update": "661 行，第 2 轮初审，将同时派发 20 组。初审已校验 2/19 批。系统内存估算已用 33.2/48.0 GiB（69.1%），可用 14.81 GiB，本次 Python 进程峰值 44.2 MiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 2 轮，初审已校验 2/19 批，复评已校验 0/0 批，所列任务已写 0/80 段。已记录启动 20 组。系统内存估算已用 33.2/48.0 GiB（69.1%），可用 14.81 GiB，本次 Python 进程峰值 41.6 MiB。在途 20 组，上次新增 20 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 2 轮，初审已校验 2/19 批，复评已校验 0/0 批，所列任务已写 4/80 段。已写回待校验 1 组，已记录启动 19 组。系统内存估算已用 33.2/48.0 GiB（69.2%），可用 14.80 GiB，本次 Python 进程峰值 41.7 MiB。在途 20 组，上次新增 20 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 2 轮，初审已校验 2/19 批，复评已校验 0/0 批，所列任务已写 80/80 段。已写回待校验 20 组。系统内存估算已用 33.2/48.0 GiB（69.2%），可用 14.80 GiB，本次 Python 进程峰值 41.6 MiB。在途 20 组，上次新增 20 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "delegate", "user_update": "661 行，第 3 轮初审，将同时派发 14 组。初审已校验 12/19 批。系统内存估算已用 33.1/48.0 GiB（68.9%），可用 14.95 GiB，本次 Python 进程峰值 43.2 MiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 3 轮，初审已校验 12/19 批，复评已校验 0/0 批，所列任务已写 0/46 段。已记录启动 14 组。系统内存估算已用 32.9/48.0 GiB（68.6%），可用 15.08 GiB，本次 Python 进程峰值 42.1 MiB。在途 14 组，上次新增 14 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 3 轮，初审已校验 12/19 批，复评已校验 0/0 批，所列任务已写 4/46 段。已写回待校验 1 组，已记录启动 13 组。系统内存估算已用 32.9/48.0 GiB（68.6%），可用 15.08 GiB，本次 Python 进程峰值 41.7 MiB。在途 14 组，上次新增 14 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 3 轮，初审已校验 12/19 批，复评已校验 0/0 批，所列任务已写 46/46 段。已写回待校验 14 组。系统内存估算已用 32.9/48.0 GiB（68.6%），可用 15.06 GiB，本次 Python 进程峰值 41.6 MiB。在途 14 组，上次新增 14 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "delegate", "user_update": "661 行，第 4 轮独立复评，将同时派发 7 组。初审已校验 19/19 批，复评已校验 0/2 批。系统内存估算已用 33.0/48.0 GiB（68.8%），可用 15.00 GiB，本次 Python 进程峰值 44.0 MiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 4 轮，初审已校验 19/19 批，复评已校验 0/2 批，所列任务已写 0/21 段。已记录启动 7 组。系统内存估算已用 33.0/48.0 GiB（68.8%），可用 15.00 GiB，本次 Python 进程峰值 41.8 MiB。在途 7 组，上次新增 7 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 4 轮，初审已校验 19/19 批，复评已校验 0/2 批，所列任务已写 3/21 段。已写回待校验 1 组，已记录启动 6 组。系统内存估算已用 33.0/48.0 GiB（68.8%），可用 14.98 GiB，本次 Python 进程峰值 41.8 MiB。在途 7 组，上次新增 7 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "progress", "user_update": "第 4 轮，初审已校验 19/19 批，复评已校验 0/2 批，所列任务已写 21/21 段。已写回待校验 7 组。系统内存估算已用 33.0/48.0 GiB（68.8%），可用 14.98 GiB，本次 Python 进程峰值 41.9 MiB。在途 7 组，上次新增 7 组，并发上限 20 组。"}
+{"simulated_workers": true, "action": "finished", "user_update": "计划内任务已收齐。初审已校验 19/19 批，复评已校验 2/2 批，分歧 0 项。系统内存估算已用 33.1/48.0 GiB（69.0%），可用 14.88 GiB，本次 Python 进程峰值 110.3 MiB。"}

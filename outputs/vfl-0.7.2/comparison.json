@@ -1,0 +1,272 @@
+[
+  {
+    "rows": 100,
+    "host": "codeagent",
+    "local": 101,
+    "pair": 824,
+    "sampled": 125,
+    "previous": {
+      "initial": 9,
+      "audit": 3,
+      "groups": 12,
+      "waves": 1,
+      "max_group": 134,
+      "request": 212134,
+      "response": 4102
+    },
+    "current": {
+      "initial": 6,
+      "audit": 3,
+      "groups": 9,
+      "waves": 1,
+      "max_group": 200,
+      "request": 167153,
+      "response": 3988
+    },
+    "group_reduction_pct": 25.0,
+    "request_reduction_pct": 21.2,
+    "initial_reduction_pct": 33.3,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  },
+  {
+    "rows": 200,
+    "host": "codeagent",
+    "local": 203,
+    "pair": 1148,
+    "sampled": 551,
+    "previous": {
+      "initial": 12,
+      "audit": 7,
+      "groups": 19,
+      "waves": 1,
+      "max_group": 134,
+      "request": 501803,
+      "response": 7147
+    },
+    "current": {
+      "initial": 8,
+      "audit": 7,
+      "groups": 15,
+      "waves": 1,
+      "max_group": 200,
+      "request": 390906,
+      "response": 6975
+    },
+    "group_reduction_pct": 21.1,
+    "request_reduction_pct": 22.1,
+    "initial_reduction_pct": 33.3,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  },
+  {
+    "rows": 250,
+    "host": "codeagent",
+    "local": 255,
+    "pair": 1506,
+    "sampled": 561,
+    "previous": {
+      "initial": 15,
+      "audit": 7,
+      "groups": 22,
+      "waves": 1,
+      "max_group": 134,
+      "request": 621232,
+      "response": 8803
+    },
+    "current": {
+      "initial": 10,
+      "audit": 7,
+      "groups": 17,
+      "waves": 1,
+      "max_group": 200,
+      "request": 472784,
+      "response": 8468
+    },
+    "group_reduction_pct": 22.7,
+    "request_reduction_pct": 23.9,
+    "initial_reduction_pct": 33.3,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  },
+  {
+    "rows": 300,
+    "host": "codeagent",
+    "local": 306,
+    "pair": 1911,
+    "sampled": 617,
+    "previous": {
+      "initial": 19,
+      "audit": 8,
+      "groups": 27,
+      "waves": 1,
+      "max_group": 134,
+      "request": 869721,
+      "response": 10700
+    },
+    "current": {
+      "initial": 13,
+      "audit": 8,
+      "groups": 21,
+      "waves": 1,
+      "max_group": 200,
+      "request": 665966,
+      "response": 10357
+    },
+    "group_reduction_pct": 22.2,
+    "request_reduction_pct": 23.4,
+    "initial_reduction_pct": 31.6,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  },
+  {
+    "rows": 300,
+    "host": "opencode",
+    "local": 306,
+    "pair": 1911,
+    "sampled": 617,
+    "previous": {
+      "initial": 19,
+      "audit": 8,
+      "groups": 27,
+      "waves": 1,
+      "max_group": 134,
+      "request": 869721,
+      "response": 10700
+    },
+    "current": {
+      "initial": 13,
+      "audit": 8,
+      "groups": 21,
+      "waves": 1,
+      "max_group": 200,
+      "request": 665966,
+      "response": 10357
+    },
+    "group_reduction_pct": 22.2,
+    "request_reduction_pct": 23.4,
+    "initial_reduction_pct": 31.6,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  },
+  {
+    "rows": 500,
+    "host": "codeagent",
+    "local": 511,
+    "pair": 3358,
+    "sampled": 169,
+    "previous": {
+      "initial": 40,
+      "audit": 3,
+      "groups": 43,
+      "waves": 2,
+      "max_group": 122,
+      "request": 1057589,
+      "response": 15934
+    },
+    "current": {
+      "initial": 28,
+      "audit": 3,
+      "groups": 31,
+      "waves": 2,
+      "max_group": 150,
+      "request": 833882,
+      "response": 14598
+    },
+    "group_reduction_pct": 27.9,
+    "request_reduction_pct": 21.2,
+    "initial_reduction_pct": 30.0,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  },
+  {
+    "rows": 661,
+    "host": "codeagent",
+    "local": 676,
+    "pair": 4401,
+    "sampled": 500,
+    "previous": {
+      "initial": 54,
+      "audit": 7,
+      "groups": 61,
+      "waves": 3,
+      "max_group": 101,
+      "request": 1488729,
+      "response": 21918
+    },
+    "current": {
+      "initial": 37,
+      "audit": 7,
+      "groups": 44,
+      "waves": 2,
+      "max_group": 150,
+      "request": 1190031,
+      "response": 20188
+    },
+    "group_reduction_pct": 27.9,
+    "request_reduction_pct": 20.1,
+    "initial_reduction_pct": 31.5,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  },
+  {
+    "rows": 661,
+    "host": "opencode",
+    "local": 676,
+    "pair": 4401,
+    "sampled": 376,
+    "previous": {
+      "initial": 54,
+      "audit": 5,
+      "groups": 59,
+      "waves": 3,
+      "max_group": 101,
+      "request": 1389105,
+      "response": 21458
+    },
+    "current": {
+      "initial": 37,
+      "audit": 5,
+      "groups": 42,
+      "waves": 2,
+      "max_group": 150,
+      "request": 1108169,
+      "response": 19728
+    },
+    "group_reduction_pct": 28.8,
+    "request_reduction_pct": 20.2,
+    "initial_reduction_pct": 31.5,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  },
+  {
+    "rows": 5000,
+    "host": "codeagent",
+    "local": 5123,
+    "pair": 26518,
+    "sampled": 1574,
+    "previous": {
+      "initial": 310,
+      "audit": 24,
+      "groups": 334,
+      "waves": 16,
+      "max_group": 131,
+      "request": 6708622,
+      "response": 148389
+    },
+    "current": {
+      "initial": 174,
+      "audit": 24,
+      "groups": 198,
+      "waves": 9,
+      "max_group": 200,
+      "request": 4555327,
+      "response": 141125
+    },
+    "group_reduction_pct": 40.7,
+    "request_reduction_pct": 32.1,
+    "initial_reduction_pct": 43.9,
+    "same_unit_and_sample_hashes": true,
+    "simulated": true
+  }
+]

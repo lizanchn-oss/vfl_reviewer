@@ -1,0 +1,33 @@
+vfl-generator
+Skill is valid!
+vfl-reviewer
+Skill is valid!
+vfl-reviser
+Skill is valid!
+vfl-structure-parser
+Skill is valid!
+vfl-workflow
+Skill is valid!
+PASS identical 0.5.30, 0.7.1, 0.7.2 vfl-structure-parser/references/header-baseline.md 7b3c3dd62580cefca3022a3a46174787e763250bba7283ca124b662c286181ca
+PASS identical 0.5.30, 0.7.1, 0.7.2 vfl-workflow/scripts/vfl_data.py 96493895e4e4d840c9088e47e045da93f323bc9219d3f8fe7cb9c24cc787c7c5
+PASS identical 0.5.30, 0.7.1, 0.7.2 vfl-workflow/scripts/vfl_excel.py 79a6d116087108537553676a93801f2b337ba89d7a351c9ea9540489ab2cd814
+PASS identical except version vfl-workflow/scripts/vfl_index.py
+PASS identical except version vfl-workflow/scripts/vfl_recall.py
+PASS identical except version vfl-workflow/scripts/vfl_small.py
+PASS manifest and CRC vfl-skill-suite-v0.7.2.zip 90
+PASS manifest and CRC vfl-skill-suite-v0.7.2-skills-only.zip 86
+Static check {'status': 'passed', 'records': 676, 'findings': 32, 'checks': ['JSON round-trip', 'view mapping', 'source and finding counts'], 'problem_count': 32, 'source_cells': 2021, 'browser_interaction': 'not_checked'}
+PASS JS syntax
+PASS performance and memory summary {'holds': 0, 'max_issued': 20, 'minimum_available_mib': 17751, 'peak_assigned': 20, 'peak_used_pct': 63.9, 'samples': 3, 'throttled': 0}
+PASS 100 codeagent 4 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 3, 'probe': 1, 'review': 6} 6
+PASS 200 codeagent 4 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 7, 'probe': 1, 'review': 8} 8
+PASS 250 codeagent 5 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 7, 'probe': 1, 'review': 10} 10
+PASS 300 codeagent 6 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 8, 'probe': 1, 'review': 13} 13
+PASS 300 opencode 6 {'audit': 1, 'probe': 1, 'review': 1} {'audit': 8, 'probe': 1, 'review': 13} 13
+PASS 500 codeagent 15 {'audit': 1, 'probe': 1, 'review': 2} {'audit': 3, 'probe': 1, 'review': 28} 20
+PASS 661 codeagent 19 {'audit': 1, 'probe': 1, 'review': 2} {'audit': 7, 'probe': 1, 'review': 37} 20
+PASS 661 opencode 19 {'audit': 1, 'probe': 1, 'review': 2} {'audit': 5, 'probe': 1, 'review': 37} 20
+PASS 5000 codeagent 175 {'audit': 2, 'probe': 1, 'review': 9} {'audit': 24, 'probe': 1, 'review': 174} 20
+PASS stressed 661 {'holds': 2, 'max_issued': 18, 'minimum_available_mib': 819, 'peak_assigned': 18, 'peak_used_pct': 95.0, 'samples': 7, 'throttled': 3} {'invalid': 1, 'missing': 1} 3 5577
+PASS stressed 5000 {'holds': 6, 'max_issued': 20, 'minimum_available_mib': 819, 'peak_assigned': 20, 'peak_used_pct': 95.0, 'samples': 21, 'throttled': 7} {'invalid': 1, 'missing': 1} 3 33425
+PASS native subset 60

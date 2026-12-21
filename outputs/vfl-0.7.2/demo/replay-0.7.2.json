@@ -1,0 +1,80 @@
+{
+  "tool": "vfl_diagnose/0.7.2",
+  "version": "0.7.2",
+  "read_only": true,
+  "model_called": false,
+  "source": "saved_raw",
+  "historical_failures": {
+    "invalid": 1
+  },
+  "error_segments": {
+    "EMPTY_EVIDENCE": 1
+  },
+  "errors": {
+    "EMPTY_EVIDENCE": 1
+  },
+  "recovery": {
+    "normalized_fields": 0,
+    "replayed_segments": 1,
+    "partially_valid_under_072": 1,
+    "valid_units_in_failed_attempts": 25,
+    "remaining_unit_attempts": 1,
+    "historically_reaccepted_attempts": 1,
+    "without_later_acceptance_attempts": 0
+  },
+  "phases": {
+    "review": {
+      "attempts": 6,
+      "historical_failed": 1,
+      "historical_pass": 5
+    },
+    "audit": {
+      "attempts": 5,
+      "historical_pass": 5
+    }
+  },
+  "totals": {
+    "repeated_unit_attempts": 1,
+    "attempted_units": 249,
+    "segments": 11
+  },
+  "unique_phase_units": 248,
+  "max_attempts_per_unit": 2,
+  "group_return_s": {
+    "count": 6,
+    "p50": 0.11,
+    "p90": 0.11,
+    "max": 0.11
+  },
+  "sample_methods": {
+    "blind": 1,
+    "risk": 1
+  },
+  "text_anomaly": {
+    "raw_issues": 1,
+    "distinct_primary_keys": 1,
+    "distinct_evidence_sets": 1,
+    "repeated_evidence_sets": 0
+  },
+  "guidance": {
+    "EMPTY_EVIDENCE": "证据含空正文，重新核实。若报告意见只能用 P，不能只凭编号推断设计。"
+  },
+  "failed_segments": [
+    {
+      "group": "g66aea36765d822eb",
+      "part": "247f1eb07bfef111eb16",
+      "phase": "review",
+      "size": 26,
+      "valid": 25,
+      "errors": [
+        {
+          "index": 7,
+          "unit": "R000007",
+          "code": "EMPTY_EVIDENCE"
+        }
+      ],
+      "historically_rejected": 1,
+      "later_accepted": 1
+    }
+  ]
+}
