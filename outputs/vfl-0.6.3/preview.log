@@ -1,7 +1,0 @@
-Confirmed records 5123 candidate pairs 26518 retrieval limits 12882
-profile local_jobs pair_jobs total_jobs blocked peak_request_bytes base added extra_pairs waiting_high_risk
-batch-profile-wide 81 271 352 0 24469 342 10 436 0
-glm-200k-8k 52 266 318 0 53515 313 5 436 0
-glm-200k-16k 41 134 175 0 65516 172 3 436 0
-glm-200k-24k 27 90 117 0 98082 114 3 436 0
-glm-200k-32k 21 67 88 0 114373 87 1 436 0

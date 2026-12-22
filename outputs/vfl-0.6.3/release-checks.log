@@ -1,9 +1,0 @@
-PASS 5 SKILL entries and 2 OpenCode worker YAML headers
-PASS acp-report JSON, coordinates, metrics, unassigned ledger, JS syntax 7 records 1 simulated findings
-PASS recall-5000-report JSON, coordinates, metrics, unassigned ledger, JS syntax 5123 records 248 simulated findings
-PASS recall-report JSON, coordinates, metrics, unassigned ledger, JS syntax 42 records 2 simulated findings
-PASS report JSON, coordinates, metrics, unassigned ledger, JS syntax 7 records 1 simulated findings
-PASS original 0.5.30, 0.6.2 and 0.6.3 header baseline, vfl_data.py, vfl_excel.py byte equality
-PASS 0.6.2 ZIP replanned mixed 5k worksheet, same original 31205 review units and pair endpoints
-PASS 0.6.2 repeated 5k baseline matches in all four simulated ACP runs
-PASS headless Chrome offline, recall count and source link G43, no page errors
