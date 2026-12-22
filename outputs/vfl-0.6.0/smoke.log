@@ -1,3 +1,0 @@
-PASS offline CLI (synthetic receipts) {'done': 2}
-PASS loopback HTTP, 413 split, bearer header and resume {'done': 3, 'split': 1}
-PASS report and key exclusion. No real model used.
