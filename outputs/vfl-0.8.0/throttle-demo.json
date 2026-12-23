@@ -1,0 +1,106 @@
+{
+  "simulated": true,
+  "steps": [
+    {
+      "action": "delegate",
+      "sent": 8,
+      "rate": {
+        "adaptive_cap": 8,
+        "groups_per_minute": null,
+        "slots": 8,
+        "wait_seconds": 0
+      }
+    },
+    {
+      "action": "rate_hold",
+      "sent": 0,
+      "rate": {
+        "adaptive_cap": 4,
+        "groups_per_minute": null,
+        "slots": 0,
+        "wait_seconds": 70
+      }
+    },
+    {
+      "action": "delegate",
+      "sent": 4,
+      "rate": {
+        "adaptive_cap": 4,
+        "groups_per_minute": null,
+        "slots": 4,
+        "wait_seconds": 0
+      }
+    },
+    {
+      "action": "delegate",
+      "sent": 5,
+      "rate": {
+        "adaptive_cap": 5,
+        "groups_per_minute": null,
+        "slots": 5,
+        "wait_seconds": 0
+      }
+    },
+    {
+      "action": "delegate",
+      "sent": 7,
+      "rate": {
+        "adaptive_cap": 7,
+        "groups_per_minute": null,
+        "slots": 7,
+        "wait_seconds": 0
+      }
+    },
+    {
+      "action": "delegate",
+      "sent": 9,
+      "rate": {
+        "adaptive_cap": 9,
+        "groups_per_minute": null,
+        "slots": 9,
+        "wait_seconds": 0
+      }
+    },
+    {
+      "action": "delegate",
+      "sent": 10,
+      "rate": {
+        "adaptive_cap": 10,
+        "groups_per_minute": null,
+        "slots": 10,
+        "wait_seconds": 0
+      }
+    },
+    {
+      "action": "delegate",
+      "sent": 2,
+      "rate": {
+        "adaptive_cap": 10,
+        "groups_per_minute": null,
+        "slots": 10,
+        "wait_seconds": 0
+      }
+    },
+    {
+      "action": "delegate",
+      "sent": 7,
+      "rate": {
+        "adaptive_cap": 10,
+        "groups_per_minute": null,
+        "slots": 10,
+        "wait_seconds": 0
+      }
+    },
+    {
+      "action": "finished",
+      "sent": 0,
+      "rate": null
+    }
+  ],
+  "complete": true,
+  "limits": {
+    "current_cap": 10,
+    "events": 1,
+    "limited_groups": 8
+  }
+}

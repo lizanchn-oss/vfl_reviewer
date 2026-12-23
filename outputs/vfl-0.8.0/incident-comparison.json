@@ -1,0 +1,277 @@
+{
+  "simulated": true,
+  "fixture": "27 logical batches, 4 local + 23 pair, 13 isolated then recovered, no differences",
+  "previous": {
+    "cases": {
+      "bad_group": {
+        "valid": 0,
+        "unaccepted": 32,
+        "codes": [
+          "BAD_TEXT_GROUP"
+        ]
+      },
+      "packet_ref": {
+        "valid": 31,
+        "unaccepted": 1,
+        "codes": [
+          "BAD_REFS"
+        ]
+      },
+      "fake_ref": {
+        "valid": 31,
+        "unaccepted": 1,
+        "codes": [
+          "BAD_REFS"
+        ]
+      }
+    },
+    "audits": [
+      {
+        "initial_done": 14,
+        "audits": 2,
+        "methods": {
+          "blind": 2
+        }
+      },
+      {
+        "initial_done": 15,
+        "audits": 3,
+        "methods": {
+          "blind": 2,
+          "recovered": 1
+        }
+      },
+      {
+        "initial_done": 16,
+        "audits": 4,
+        "methods": {
+          "blind": 2,
+          "recovered": 2
+        }
+      },
+      {
+        "initial_done": 17,
+        "audits": 5,
+        "methods": {
+          "blind": 2,
+          "recovered": 3
+        }
+      },
+      {
+        "initial_done": 18,
+        "audits": 6,
+        "methods": {
+          "blind": 2,
+          "recovered": 4
+        }
+      },
+      {
+        "initial_done": 19,
+        "audits": 7,
+        "methods": {
+          "blind": 2,
+          "recovered": 5
+        }
+      },
+      {
+        "initial_done": 20,
+        "audits": 8,
+        "methods": {
+          "blind": 2,
+          "recovered": 6
+        }
+      },
+      {
+        "initial_done": 21,
+        "audits": 9,
+        "methods": {
+          "blind": 2,
+          "recovered": 7
+        }
+      },
+      {
+        "initial_done": 22,
+        "audits": 10,
+        "methods": {
+          "blind": 2,
+          "recovered": 8
+        }
+      },
+      {
+        "initial_done": 23,
+        "audits": 11,
+        "methods": {
+          "blind": 2,
+          "recovered": 9
+        }
+      },
+      {
+        "initial_done": 24,
+        "audits": 12,
+        "methods": {
+          "blind": 2,
+          "recovered": 10
+        }
+      },
+      {
+        "initial_done": 25,
+        "audits": 13,
+        "methods": {
+          "blind": 2,
+          "recovered": 11
+        }
+      },
+      {
+        "initial_done": 26,
+        "audits": 14,
+        "methods": {
+          "blind": 2,
+          "recovered": 12
+        }
+      },
+      {
+        "initial_done": 27,
+        "audits": 15,
+        "methods": {
+          "blind": 2,
+          "recovered": 13
+        }
+      }
+    ]
+  },
+  "current": {
+    "cases": {
+      "bad_group": {
+        "valid": 30,
+        "unaccepted": 2,
+        "codes": [
+          "BAD_ISSUE"
+        ]
+      },
+      "packet_ref": {
+        "valid": 32,
+        "unaccepted": 0,
+        "codes": []
+      },
+      "fake_ref": {
+        "valid": 31,
+        "unaccepted": 1,
+        "codes": [
+          "BAD_REFS"
+        ]
+      },
+      "partial": {
+        "valid": 18,
+        "unaccepted": 14,
+        "codes": [
+          "NOT_DONE"
+        ]
+      },
+      "individual": {
+        "valid": 32,
+        "unaccepted": 0,
+        "codes": []
+      }
+    },
+    "audits": [
+      {
+        "initial_done": 14,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 15,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 16,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 17,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 18,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 19,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 20,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 21,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 22,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 23,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 24,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 25,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 26,
+        "audits": 1,
+        "methods": {
+          "blind": 1
+        }
+      },
+      {
+        "initial_done": 27,
+        "audits": 3,
+        "methods": {
+          "blind": 3
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "simulated": true,
+  "model_called": false,
+  "previous": "0.7.2",
+  "current": "0.8.0",
+  "comparisons": [
+    {
+      "rows": 100,
+      "host": "codeagent",
+      "local": 101,
+      "pairs": 824,
+      "sampled_units": 125,
+      "review_groups": 6,
+      "audit_groups": 3,
+      "previous": {
+        "review_waves": 1,
+        "peak_groups": 6,
+        "request_bytes": 167153,
+        "reply_bytes": 3988
+      },
+      "current": {
+        "review_waves": 1,
+        "peak_groups": 6,
+        "request_bytes": 154040,
+        "reply_bytes": 3123
+      },
+      "request_change_pct": -7.84,
+      "reply_change_pct": -21.69
+    },
+    {
+      "rows": 200,
+      "host": "codeagent",
+      "local": 203,
+      "pairs": 1148,
+      "sampled_units": 551,
+      "review_groups": 8,
+      "audit_groups": 7,
+      "previous": {
+        "review_waves": 1,
+        "peak_groups": 8,
+        "request_bytes": 390906,
+        "reply_bytes": 6975
+      },
+      "current": {
+        "review_waves": 1,
+        "peak_groups": 8,
+        "request_bytes": 369051,
+        "reply_bytes": 5409
+      },
+      "request_change_pct": -5.59,
+      "reply_change_pct": -22.45
+    },
+    {
+      "rows": 250,
+      "host": "codeagent",
+      "local": 255,
+      "pairs": 1506,
+      "sampled_units": 561,
+      "review_groups": 10,
+      "audit_groups": 7,
+      "previous": {
+        "review_waves": 1,
+        "peak_groups": 10,
+        "request_bytes": 472784,
+        "reply_bytes": 8468
+      },
+      "current": {
+        "review_waves": 2,
+        "peak_groups": 8,
+        "request_bytes": 448015,
+        "reply_bytes": 6545
+      },
+      "request_change_pct": -5.24,
+      "reply_change_pct": -22.71
+    },
+    {
+      "rows": 300,
+      "host": "codeagent",
+      "local": 306,
+      "pairs": 1911,
+      "sampled_units": 617,
+      "review_groups": 13,
+      "audit_groups": 8,
+      "previous": {
+        "review_waves": 1,
+        "peak_groups": 13,
+        "request_bytes": 665966,
+        "reply_bytes": 10357
+      },
+      "current": {
+        "review_waves": 2,
+        "peak_groups": 8,
+        "request_bytes": 635369,
+        "reply_bytes": 8022
+      },
+      "request_change_pct": -4.59,
+      "reply_change_pct": -22.55
+    },
+    {
+      "rows": 300,
+      "host": "opencode",
+      "local": 306,
+      "pairs": 1911,
+      "sampled_units": 617,
+      "review_groups": 13,
+      "audit_groups": 8,
+      "previous": {
+        "review_waves": 1,
+        "peak_groups": 13,
+        "request_bytes": 665966,
+        "reply_bytes": 10357
+      },
+      "current": {
+        "review_waves": 2,
+        "peak_groups": 8,
+        "request_bytes": 635369,
+        "reply_bytes": 8022
+      },
+      "request_change_pct": -4.59,
+      "reply_change_pct": -22.55
+    },
+    {
+      "rows": 500,
+      "host": "codeagent",
+      "local": 511,
+      "pairs": 3358,
+      "sampled_units": 500,
+      "review_groups": 28,
+      "audit_groups": 7,
+      "previous": {
+        "review_waves": 2,
+        "peak_groups": 20,
+        "request_bytes": 943907,
+        "reply_bytes": 15768
+      },
+      "current": {
+        "review_waves": 3,
+        "peak_groups": 10,
+        "request_bytes": 892912,
+        "reply_bytes": 12157
+      },
+      "request_change_pct": -5.4,
+      "reply_change_pct": -22.9
+    },
+    {
+      "rows": 661,
+      "host": "codeagent",
+      "local": 676,
+      "pairs": 4401,
+      "sampled_units": 500,
+      "review_groups": 37,
+      "audit_groups": 7,
+      "previous": {
+        "review_waves": 2,
+        "peak_groups": 20,
+        "request_bytes": 1178977,
+        "reply_bytes": 20188
+      },
+      "current": {
+        "review_waves": 4,
+        "peak_groups": 10,
+        "request_bytes": 1114869,
+        "reply_bytes": 15580
+      },
+      "request_change_pct": -5.44,
+      "reply_change_pct": -22.83
+    },
+    {
+      "rows": 661,
+      "host": "opencode",
+      "local": 676,
+      "pairs": 4401,
+      "sampled_units": 500,
+      "review_groups": 37,
+      "audit_groups": 7,
+      "previous": {
+        "review_waves": 2,
+        "peak_groups": 20,
+        "request_bytes": 1190031,
+        "reply_bytes": 20188
+      },
+      "current": {
+        "review_waves": 4,
+        "peak_groups": 10,
+        "request_bytes": 1125923,
+        "reply_bytes": 15580
+      },
+      "request_change_pct": -5.39,
+      "reply_change_pct": -22.83
+    },
+    {
+      "rows": 5000,
+      "host": "codeagent",
+      "local": 5123,
+      "pairs": 26518,
+      "sampled_units": 1699,
+      "review_groups": 174,
+      "audit_groups": 25,
+      "previous": {
+        "review_waves": 9,
+        "peak_groups": 20,
+        "request_bytes": 4589799,
+        "reply_bytes": 141317
+      },
+      "current": {
+        "review_waves": 18,
+        "peak_groups": 10,
+        "request_bytes": 4298399,
+        "reply_bytes": 113609
+      },
+      "request_change_pct": -6.35,
+      "reply_change_pct": -19.61
+    }
+  ]
+}

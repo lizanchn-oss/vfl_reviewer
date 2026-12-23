@@ -1,0 +1,302 @@
+{
+  "rows": 661,
+  "simulated": true,
+  "source_unchanged": true,
+  "unique_accepted": 5577,
+  "coverage": {
+    "local": {
+      "blocked": 0,
+      "max_bytes": 45103,
+      "reused": 0,
+      "reviewed": 676,
+      "total": 676
+    },
+    "pair": {
+      "blocked": 0,
+      "max_bytes": 76967,
+      "reused": 0,
+      "reviewed": 4401,
+      "total": 4401
+    }
+  },
+  "pair_hash": "f6aa7c5346f69471b5bef7f9da3b176edf0715e2b705c438783d355b5df0f6d8",
+  "performance": {
+    "accepted_parts": 197,
+    "accepted_units": 5577,
+    "attempted_parts": 199,
+    "cost": {
+      "groups": {
+        "audit_initial": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 7,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "reasoning_groups": 0,
+          "reasoning_tokens": null,
+          "request_groups": 0,
+          "requests": null
+        },
+        "audit_retry": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 2,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "reasoning_groups": 0,
+          "reasoning_tokens": null,
+          "request_groups": 0,
+          "requests": null
+        },
+        "review_initial": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 37,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "reasoning_groups": 0,
+          "reasoning_tokens": null,
+          "request_groups": 0,
+          "requests": null
+        },
+        "review_retry": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 1,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "reasoning_groups": 0,
+          "reasoning_tokens": null,
+          "request_groups": 0,
+          "requests": null
+        }
+      },
+      "longest_retry": {
+        "elapsed_s": 0.212,
+        "first_error": "MISSING",
+        "generations": 1
+      },
+      "max_retry_generations": 1,
+      "phases": {
+        "audit": {
+          "first_attempt_units": 500,
+          "first_pass_segments": 20,
+          "first_segments": 21,
+          "first_self_checked_segments": 0,
+          "first_self_pass_segments": null,
+          "first_valid_units": 468,
+          "tail_10_s": 0.052,
+          "tail_1_s": 0.0,
+          "total_units": 500
+        },
+        "review": {
+          "first_attempt_units": 5077,
+          "first_pass_segments": 174,
+          "first_segments": 175,
+          "first_self_checked_segments": 0,
+          "first_self_pass_segments": null,
+          "first_valid_units": 5045,
+          "tail_10_s": 0.041,
+          "tail_1_s": 0.0,
+          "total_units": 5077
+        }
+      },
+      "ready_to_issue_s": {
+        "max": 1.167,
+        "p50": 0.705,
+        "p90": 1.059
+      },
+      "worker_checks": {
+        "failed": null,
+        "packets": 0,
+        "script_ms": null,
+        "segments": null
+      }
+    },
+    "disagreement_classes": {},
+    "elapsed_s": 0.99,
+    "failed_parts": {
+      "invalid": 1,
+      "missing": 1
+    },
+    "file_peak_overlap": null,
+    "host_metrics": {
+      "completion_tokens": null,
+      "groups": 0,
+      "prompt_tokens": null,
+      "queued_ms": null,
+      "runtime_ms": null
+    },
+    "observed_groups": 0,
+    "phases": {
+      "audit": {
+        "attempted_packets": 9,
+        "dispatch_span_s": 0.109
+      },
+      "review": {
+        "attempted_packets": 38,
+        "dispatch_span_s": 0.841
+      }
+    },
+    "queue": {
+      "done": 45,
+      "partial": 2
+    },
+    "recovery": {
+      "error_codes": {
+        "MISSING": 1,
+        "TRUNCATED": 1
+      },
+      "first_attempt_units": 5577,
+      "first_pass_segments": 194,
+      "first_segments": 196,
+      "first_valid_units": 5513,
+      "group_cost": {
+        "initial": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 44,
+          "measured_groups": 0,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "queued_ms": null,
+          "runtime_ms": null
+        },
+        "retry": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 3,
+          "measured_groups": 0,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "queued_ms": null,
+          "runtime_ms": null
+        }
+      },
+      "group_return_s": {
+        "max": 0.169,
+        "p50": 0.053,
+        "p90": 0.115
+      },
+      "normalized": 0,
+      "preserved_in_partial": 0,
+      "retry_reply_bytes": 180,
+      "retry_request_bytes": 58419,
+      "retry_units": 64
+    },
+    "reply_bytes": 11818,
+    "request_bytes": 1178247,
+    "retry_packets": 3,
+    "sample_methods": {
+      "blind": 2
+    },
+    "sampled_units": 500,
+    "throttle": {
+      "current_cap": 10,
+      "events": 0,
+      "limited_groups": 0
+    },
+    "units_per_wall_min": 338302.42,
+    "wire": {
+      "encoded_record_bytes": 809858,
+      "object_tables": 45,
+      "original_record_bytes": 1022772,
+      "pivot_pairs": 1283,
+      "table_pairs": 2755,
+      "text_references": 0,
+      "variant_pairs": 1852
+    }
+  },
+  "memory": {
+    "holds": 2,
+    "max_issued": 10,
+    "minimum_available_mib": 819,
+    "peak_assigned": 10,
+    "peak_used_pct": 95.0,
+    "samples": 9,
+    "throttled": 2
+  },
+  "trace": [
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 8,
+      "limit": 8,
+      "available_mib": 8000,
+      "message": "661 行，第 1 轮初审，将同时派发 8 组。初审已校验 0/19 批。当前并发目标 8 组。系统内存估算已用 8.2/16.0 GiB（51.2%），可用 7.81 GiB。在途 0 组，可新增 8 组，上限 10 组（动态并发目标）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 1,
+      "issued": 6,
+      "limit": 6,
+      "available_mib": 4200,
+      "message": "661 行，第 2 轮初审，将同时派发 6 组。初审已校验 1/19 批。有 1 段未通过，已保留其余有效回执。当前并发目标 10 组。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 6 组，上限 10 组（内存预算限流）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 2,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 1000,
+      "message": "初审已校验 2/19 批，复评已校验 0/0 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 10 组。系统内存估算已用 15.0/16.0 GiB（93.9%），可用 0.98 GiB。在途 0 组，可新增 0 组，上限 10 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 2,
+      "issued": 10,
+      "limit": 10,
+      "available_mib": 12200,
+      "message": "661 行，第 3 轮初审，将同时派发 10 组。初审已校验 2/19 批。当前并发目标 10 组。系统内存估算已用 4.1/16.0 GiB（25.5%），可用 11.91 GiB。在途 0 组，可新增 10 组，上限 10 组（并发上限）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 9,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 819,
+      "message": "初审已校验 9/19 批，复评已校验 0/0 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 10 组。系统内存估算已用 15.2/16.0 GiB（95.0%），可用 0.80 GiB。在途 0 组，可新增 0 组，上限 10 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 9,
+      "issued": 10,
+      "limit": 10,
+      "available_mib": 6500,
+      "message": "661 行，第 4 轮初审，将同时派发 10 组。初审已校验 9/19 批。当前并发目标 10 组。系统内存估算已用 9.7/16.0 GiB（60.3%），可用 6.35 GiB。在途 0 组，可新增 10 组，上限 10 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 15,
+      "issued": 4,
+      "limit": 10,
+      "available_mib": 13000,
+      "message": "661 行，第 5 轮初审，将同时派发 4 组。初审已校验 15/19 批。当前并发目标 10 组。系统内存估算已用 3.3/16.0 GiB（20.7%），可用 12.70 GiB。在途 0 组，可新增 10 组，上限 10 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "audit",
+      "done": 19,
+      "issued": 7,
+      "limit": 10,
+      "available_mib": 15300,
+      "message": "661 行，第 6 轮独立复评，将同时派发 7 组。初审已校验 19/19 批，复评已校验 0/2 批。当前并发目标 10 组。系统内存估算已用 1.1/16.0 GiB（6.6%），可用 14.94 GiB。在途 0 组，可新增 10 组，上限 10 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "audit",
+      "done": 19,
+      "issued": 2,
+      "limit": 6,
+      "available_mib": 4200,
+      "message": "661 行，第 7 轮独立复评，将同时派发 2 组。初审已校验 19/19 批，复评已校验 1/2 批。有 1 段未通过，已保留其余有效回执。当前并发目标 10 组。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 6 组，上限 10 组（内存预算限流）。"
+    }
+  ]
+}
