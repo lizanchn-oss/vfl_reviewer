@@ -1,0 +1,70 @@
+{
+  "simulated": true,
+  "source_unchanged": true,
+  "text": {
+    "count": 2,
+    "groups": [
+      {
+        "basis": "topic_only",
+        "common_evidence": [],
+        "count": 2,
+        "example": "使能条件缺少时序说明",
+        "id": "a33a8d7664a9928f",
+        "members": [
+          "877cb3fb105cd1eb68e73096ae3339888c23501df9b1097c963371133170fa7a",
+          "de9146bf14573bcdd187a9656ae5045cc6bac8ce97c247fd763f0164d68d826e"
+        ],
+        "priority": "P2",
+        "status": "suspected",
+        "topic": "条件或范围",
+        "unique_reasons": 2
+      },
+      {
+        "basis": "same_reason",
+        "common_evidence": [],
+        "count": 6,
+        "example": "检查日志输出未说明预期的事件和字段，是否需要补充判定标准？",
+        "id": "6c040f5f0fccaaf8",
+        "members": [
+          "75e5176971be01be8604a2a950be02c41838c080a522fed41c9e7660df506b32",
+          "d4da9d870cc3b738b73b3885d1deeecd7e144148e218d077b00f823a871c3420",
+          "080cffc828d4fd1365247cd73dd88273ebe8b9ddfc22fc61a6a6962d0dee64bc",
+          "71d5258bb05102fb539714a3b5e168fb4456f3c68476cd5fca4558dbd8de32cb",
+          "889d413bb8dc2f2d000cca68a37477ee7b52d885e962b28a466159a2a0914f74",
+          "5e4e320ca0eaa27d9d1159c62e8abc0f4ec580baf9c07507501c2cd802006676"
+        ],
+        "priority": "P3",
+        "status": "pending_review",
+        "topic": "预期或判定标准",
+        "unique_reasons": 1
+      }
+    ],
+    "multi": 2,
+    "same_reason": 1,
+    "topic_only": 1,
+    "total": 8
+  },
+  "objects": {
+    "axes": 3,
+    "fallback_pairs": 93,
+    "fallback_reviewed": 93,
+    "grouped_pairs": 152,
+    "grouped_reviewed": 152,
+    "multi_pair_axes": 3,
+    "reviewed_pairs": 245,
+    "total_pairs": 245
+  },
+  "wire": {
+    "encoded_record_bytes": 15311,
+    "object_tables": 8,
+    "original_record_bytes": 31180,
+    "pivot_pairs": 170,
+    "table_pairs": 304,
+    "text_references": 181,
+    "variant_pairs": 304
+  },
+  "legacy_hypothetical_vs_current": {
+    "old_hypothetical_bytes": 231,
+    "current_bytes": 1227
+  }
+}

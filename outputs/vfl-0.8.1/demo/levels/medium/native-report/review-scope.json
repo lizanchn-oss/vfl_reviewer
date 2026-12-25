@@ -1,0 +1,1 @@
+{"audit":"one_risk_batch_if_flagged","excluded_hash":"0021538f28b11c2dafdadc3e14e48b5c7459f6e9ce7b9f08ac8e7ca21e0fb171","excluded_lanes":{"B":1502,"B+C":92,"C":919},"excluded_pairs":2513,"filtered_issue_instances":0,"full_pairs":4401,"full_pairs_hash":"1db1ccea8e2b33e6629f0aed9d080c5e394cd005f41f3e11acbd338f041544e3","label":"中度","level":"medium","scheduled_pairs":1888}

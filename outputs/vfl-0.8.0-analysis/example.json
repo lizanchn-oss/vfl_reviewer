@@ -1,0 +1,185 @@
+{
+  "timing": {
+    "groups_by_phase": {
+      "review_first": 37,
+      "audit_first": 7
+    },
+    "span_s": 1.551,
+    "recorded_elapsed_s": 1.55,
+    "no_outstanding_group_s": 0.457,
+    "gaps": {
+      "n": 4,
+      "p50_s": 0.054,
+      "p90_s": 0.25,
+      "p100_s": 0.25
+    },
+    "dispatch_to_collect": {
+      "n": 44,
+      "p50_s": 0.164,
+      "p90_s": 0.245,
+      "p100_s": 0.28
+    },
+    "marker_to_last_write": {
+      "n": 44,
+      "p50_s": 0.008,
+      "p90_s": 0.012,
+      "p100_s": 0.012
+    },
+    "host_runtime": {
+      "n": 0,
+      "p50_s": null,
+      "p90_s": null,
+      "p100_s": null
+    },
+    "unknown_file_groups": 0,
+    "observed_file_group_s": 0.366,
+    "observed_file_group_s_per_wall_s": 0.236
+  },
+  "phases": {
+    "review": {
+      "segments": 175,
+      "missing": 0,
+      "first_segments": 175,
+      "first_pass": 175,
+      "first_collection_pass_pct": 100.0,
+      "self_pass_pct_for_checked_first": null
+    },
+    "audit": {
+      "segments": 21,
+      "missing": 0,
+      "first_segments": 21,
+      "first_pass": 21,
+      "first_collection_pass_pct": 100.0,
+      "self_pass_pct_for_checked_first": null
+    }
+  },
+  "worker_checks": {
+    "packets": 44,
+    "checked_packets": 0,
+    "checked_pct": 0.0
+  },
+  "missing": {
+    "groups_with_missing": 0,
+    "whole_groups_missing": 0
+  },
+  "retry_by_trigger": {},
+  "retry_bytes_pct": 0.0,
+  "memory_reasons": {
+    "adaptive": 1,
+    "configured_cap": 4
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "phase": "review",
+      "groups": 8,
+      "file_observed": 8,
+      "groups_with_missing": 0,
+      "dispatch_to_collect_span_s": 0.284,
+      "last_two_write_gap_s": 0.0,
+      "after_write_until_last_group_write_slot_s": 0.003
+    },
+    {
+      "wave": 2,
+      "phase": "review",
+      "groups": 10,
+      "file_observed": 10,
+      "groups_with_missing": 0,
+      "dispatch_to_collect_span_s": 0.277,
+      "last_two_write_gap_s": 0.0,
+      "after_write_until_last_group_write_slot_s": 0.006
+    },
+    {
+      "wave": 3,
+      "phase": "review",
+      "groups": 10,
+      "file_observed": 10,
+      "groups_with_missing": 0,
+      "dispatch_to_collect_span_s": 0.207,
+      "last_two_write_gap_s": 0.0,
+      "after_write_until_last_group_write_slot_s": 0.003
+    },
+    {
+      "wave": 4,
+      "phase": "review",
+      "groups": 9,
+      "file_observed": 9,
+      "groups_with_missing": 0,
+      "dispatch_to_collect_span_s": 0.167,
+      "last_two_write_gap_s": 0.0,
+      "after_write_until_last_group_write_slot_s": 0.005
+    },
+    {
+      "wave": 5,
+      "phase": "audit",
+      "groups": 7,
+      "file_observed": 7,
+      "groups_with_missing": 0,
+      "dispatch_to_collect_span_s": 0.158,
+      "last_two_write_gap_s": 0.0,
+      "after_write_until_last_group_write_slot_s": 0.003
+    }
+  ],
+  "memory": [
+    {
+      "wave": 1,
+      "actual_new": 8,
+      "reason": "adaptive",
+      "active": 0,
+      "used_pct": 65.0,
+      "new_memory_ceiling": {
+        "512": 10,
+        "256": 10,
+        "128": 10
+      }
+    },
+    {
+      "wave": 2,
+      "actual_new": 10,
+      "reason": "configured_cap",
+      "active": 0,
+      "used_pct": 64.9,
+      "new_memory_ceiling": {
+        "512": 10,
+        "256": 10,
+        "128": 10
+      }
+    },
+    {
+      "wave": 3,
+      "actual_new": 10,
+      "reason": "configured_cap",
+      "active": 0,
+      "used_pct": 65.0,
+      "new_memory_ceiling": {
+        "512": 10,
+        "256": 10,
+        "128": 10
+      }
+    },
+    {
+      "wave": 4,
+      "actual_new": 9,
+      "reason": "configured_cap",
+      "active": 0,
+      "used_pct": 64.9,
+      "new_memory_ceiling": {
+        "512": 10,
+        "256": 10,
+        "128": 10
+      }
+    },
+    {
+      "wave": 5,
+      "actual_new": 7,
+      "reason": "configured_cap",
+      "active": 0,
+      "used_pct": 64.9,
+      "new_memory_ceiling": {
+        "512": 10,
+        "256": 10,
+        "128": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"cap":8,"feedback":"warmup","packet_splits":0,"phase":"review","sample_n":0,"seconds_per_unit":null,"slot_mib":256,"unit_cap":200,"wave":1}
+{"cap":8,"feedback":"warmup","packet_splits":0,"phase":"audit","sample_n":0,"seconds_per_unit":null,"slot_mib":256,"unit_cap":96,"wave":2}

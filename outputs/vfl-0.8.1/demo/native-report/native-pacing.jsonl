@@ -1,0 +1,5 @@
+{"cap":8,"feedback":"warmup","packet_splits":8,"phase":"review","sample_n":0,"seconds_per_unit":null,"slot_mib":256,"unit_cap":128,"wave":1}
+{"cap":10,"feedback":"warmup","packet_splits":0,"phase":"review","sample_n":0,"seconds_per_unit":null,"slot_mib":256,"unit_cap":200,"wave":2}
+{"cap":12,"feedback":"insufficient","packet_splits":0,"phase":"review","sample_n":0,"seconds_per_unit":null,"slot_mib":256,"unit_cap":200,"wave":3}
+{"cap":14,"feedback":"insufficient","packet_splits":0,"phase":"review","sample_n":0,"seconds_per_unit":null,"slot_mib":256,"unit_cap":200,"wave":4}
+{"cap":16,"feedback":"insufficient","packet_splits":7,"phase":"audit","sample_n":0,"seconds_per_unit":null,"slot_mib":256,"unit_cap":64,"wave":5}

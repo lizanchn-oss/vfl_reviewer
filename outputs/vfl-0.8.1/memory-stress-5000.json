@@ -1,0 +1,590 @@
+{
+  "rows": 5000,
+  "simulated": true,
+  "source_unchanged": true,
+  "unique_accepted": 33425,
+  "coverage": {
+    "local": {
+      "blocked": 0,
+      "max_bytes": 30138,
+      "reused": 0,
+      "reviewed": 5123,
+      "total": 5123
+    },
+    "pair": {
+      "blocked": 0,
+      "max_bytes": 65519,
+      "reused": 0,
+      "reviewed": 26518,
+      "total": 26518
+    }
+  },
+  "pair_hash": "5d8b164e5d1971fab462e4e37d292aaaf2b6d56e804e5963f4080fb1f2bc5f19",
+  "performance": {
+    "accepted_parts": 1317,
+    "accepted_units": 33425,
+    "attempted_parts": 1319,
+    "cost": {
+      "groups": {
+        "audit_initial": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 48,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "reasoning_groups": 0,
+          "reasoning_tokens": null,
+          "request_groups": 0,
+          "requests": null
+        },
+        "audit_retry": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 2,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "reasoning_groups": 0,
+          "reasoning_tokens": null,
+          "request_groups": 0,
+          "requests": null
+        },
+        "review_initial": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 307,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "reasoning_groups": 0,
+          "reasoning_tokens": null,
+          "request_groups": 0,
+          "requests": null
+        },
+        "review_retry": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 1,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "reasoning_groups": 0,
+          "reasoning_tokens": null,
+          "request_groups": 0,
+          "requests": null
+        }
+      },
+      "longest_retry": {
+        "elapsed_s": 0.196,
+        "first_error": "TRUNCATED",
+        "generations": 1
+      },
+      "max_retry_generations": 1,
+      "phases": {
+        "audit": {
+          "first_attempt_units": 1784,
+          "first_pass_segments": 95,
+          "first_segments": 96,
+          "first_self_checked_segments": 0,
+          "first_self_pass_segments": null,
+          "first_valid_units": 1752,
+          "tail_10_s": 0.021,
+          "tail_1_s": 0.0,
+          "total_units": 1784
+        },
+        "review": {
+          "first_attempt_units": 31641,
+          "first_pass_segments": 1219,
+          "first_segments": 1220,
+          "first_self_checked_segments": 0,
+          "first_self_pass_segments": null,
+          "first_valid_units": 31609,
+          "tail_10_s": 0.564,
+          "tail_1_s": 0.025,
+          "total_units": 31641
+        }
+      },
+      "ready_to_issue_s": {
+        "max": 5.139,
+        "p50": 2.113,
+        "p90": 4.081
+      },
+      "worker_checks": {
+        "failed": null,
+        "packets": 0,
+        "script_ms": null,
+        "segments": null
+      }
+    },
+    "disagreement_classes": {},
+    "elapsed_s": 4.98,
+    "failed_parts": {
+      "invalid": 1,
+      "missing": 1
+    },
+    "file_peak_overlap": null,
+    "host_metrics": {
+      "completion_tokens": null,
+      "groups": 0,
+      "prompt_tokens": null,
+      "queued_ms": null,
+      "runtime_ms": null
+    },
+    "observed_groups": 0,
+    "pacing": {
+      "recovery_wire": {
+        "full_bytes": 29416,
+        "packets": 3,
+        "sent_bytes": 22952
+      },
+      "rescued": {},
+      "resumes": {
+        "groups": 0,
+        "segments": 0
+      },
+      "sizing": {
+        "extra_packets": 153,
+        "max_slot_mib": 992,
+        "min_slot_mib": 256,
+        "waves": 28
+      }
+    },
+    "phases": {
+      "audit": {
+        "attempted_packets": 50,
+        "dispatch_span_s": 0.415
+      },
+      "review": {
+        "attempted_packets": 308,
+        "dispatch_span_s": 4.43
+      }
+    },
+    "queue": {
+      "done": 356,
+      "partial": 2
+    },
+    "recovery": {
+      "error_codes": {
+        "MISSING": 1,
+        "TRUNCATED": 1
+      },
+      "first_attempt_units": 33425,
+      "first_pass_segments": 1314,
+      "first_segments": 1316,
+      "first_valid_units": 33361,
+      "group_cost": {
+        "initial": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 355,
+          "measured_groups": 0,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "queued_ms": null,
+          "runtime_ms": null
+        },
+        "retry": {
+          "completion_groups": 0,
+          "completion_tokens": null,
+          "groups": 3,
+          "measured_groups": 0,
+          "prompt_groups": 0,
+          "prompt_tokens": null,
+          "queued_ms": null,
+          "runtime_ms": null
+        }
+      },
+      "group_return_s": {
+        "max": 0.165,
+        "p50": 0.065,
+        "p90": 0.124
+      },
+      "normalized": 0,
+      "preserved_in_partial": 0,
+      "retry_reply_bytes": 180,
+      "retry_request_bytes": 22952,
+      "retry_units": 64
+    },
+    "reply_bytes": 78723,
+    "request_bytes": 5227086,
+    "retry_packets": 3,
+    "sample_methods": {
+      "blind": 10
+    },
+    "sampled_units": 1784,
+    "throttle": {
+      "current_cap": 20,
+      "events": 0,
+      "limited_groups": 0
+    },
+    "units_per_wall_min": 402820.28,
+    "wire": {
+      "encoded_record_bytes": 2916686,
+      "object_tables": 528,
+      "original_record_bytes": 3653075,
+      "pivot_pairs": 0,
+      "table_pairs": 27794,
+      "text_references": 0,
+      "variant_pairs": 7567
+    }
+  },
+  "memory": {
+    "holds": 11,
+    "max_issued": 20,
+    "minimum_available_mib": 819,
+    "peak_assigned": 20,
+    "peak_used_pct": 95.0,
+    "samples": 39,
+    "throttled": 11
+  },
+  "trace": [
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 8,
+      "limit": 8,
+      "available_mib": 8000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 1 轮初审，将同时派发 8 组。初审已校验 0/175 批。当前并发目标 8 组。单组目标上限 128 项，每组预留 256 MiB。系统内存估算已用 8.2/16.0 GiB（51.2%），可用 7.81 GiB。在途 0 组，可新增 8 组，上限 20 组（动态并发目标）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 5,
+      "limit": 5,
+      "available_mib": 4200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 2 轮初审，将同时派发 5 组。初审已校验 0/175 批。有 1 段未通过，已保留其余有效回执。当前并发目标 10 组。单组目标上限 128 项，每组预留 594 MiB。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 5 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 0,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 1000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 0/175 批，复评已校验 0/0 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 10 组。系统内存估算已用 15.0/16.0 GiB（93.9%），可用 0.98 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 10,
+      "limit": 10,
+      "available_mib": 12200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 3 轮初审，将同时派发 10 组。初审已校验 0/175 批。当前并发目标 10 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 4.1/16.0 GiB（25.5%），可用 11.91 GiB。在途 0 组，可新增 10 组，上限 20 组（动态并发目标）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 0,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 819,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 0/175 批，复评已校验 0/0 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 12 组。系统内存估算已用 15.2/16.0 GiB（95.0%），可用 0.80 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 11,
+      "limit": 11,
+      "available_mib": 6500,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 4 轮初审，将同时派发 11 组。初审已校验 0/175 批。当前并发目标 12 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 9.7/16.0 GiB（60.3%），可用 6.35 GiB。在途 0 组，可新增 11 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 12,
+      "limit": 12,
+      "available_mib": 13000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 5 轮初审，将同时派发 12 组。初审已校验 0/175 批。当前并发目标 12 组。单组目标上限 128 项，每组预留 448 MiB。系统内存估算已用 3.3/16.0 GiB（20.7%），可用 12.70 GiB。在途 0 组，可新增 12 组，上限 20 组（动态并发目标）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 14,
+      "limit": 14,
+      "available_mib": 15300,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 6 轮初审，将同时派发 14 组。初审已校验 0/175 批。当前并发目标 14 组。单组目标上限 128 项，每组预留 384 MiB。系统内存估算已用 1.1/16.0 GiB（6.6%），可用 14.94 GiB。在途 0 组，可新增 14 组，上限 20 组（动态并发目标）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 3,
+      "limit": 3,
+      "available_mib": 4200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 7 轮初审，将同时派发 3 组。初审已校验 0/175 批。当前并发目标 16 组。单组目标上限 128 项，每组预留 992 MiB。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 3 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 0,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 1000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 0/175 批，复评已校验 0/0 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 16 组。系统内存估算已用 15.0/16.0 GiB（93.9%），可用 0.98 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 16,
+      "limit": 16,
+      "available_mib": 12200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 8 轮初审，将同时派发 16 组。初审已校验 0/175 批。当前并发目标 16 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 4.1/16.0 GiB（25.5%），可用 11.91 GiB。在途 0 组，可新增 16 组，上限 20 组（动态并发目标）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 0,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 819,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 0/175 批，复评已校验 0/0 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 18 组。系统内存估算已用 15.2/16.0 GiB（95.0%），可用 0.80 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 11,
+      "limit": 11,
+      "available_mib": 6500,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 9 轮初审，将同时派发 11 组。初审已校验 0/175 批。当前并发目标 18 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 9.7/16.0 GiB（60.3%），可用 6.35 GiB。在途 0 组，可新增 11 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 18,
+      "limit": 18,
+      "available_mib": 13000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 10 轮初审，将同时派发 18 组。初审已校验 0/175 批。当前并发目标 18 组。单组目标上限 128 项，每组预留 448 MiB。系统内存估算已用 3.3/16.0 GiB（20.7%），可用 12.70 GiB。在途 0 组，可新增 18 组，上限 20 组（动态并发目标）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 15300,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 11 轮初审，将同时派发 20 组。初审已校验 0/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 384 MiB。系统内存估算已用 1.1/16.0 GiB（6.6%），可用 14.94 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 4,
+      "limit": 4,
+      "available_mib": 4200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 12 轮初审，将同时派发 4 组。初审已校验 0/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 694 MiB。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 4 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 0,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 1000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 0/175 批，复评已校验 0/0 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 20 组。系统内存估算已用 15.0/16.0 GiB（93.9%），可用 0.98 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 0,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 12200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 13 轮初审，将同时派发 20 组。初审已校验 0/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 4.1/16.0 GiB（25.5%），可用 11.91 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 19,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 819,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 19/175 批，复评已校验 0/0 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 20 组。系统内存估算已用 15.2/16.0 GiB（95.0%），可用 0.80 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 19,
+      "issued": 11,
+      "limit": 11,
+      "available_mib": 6500,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 14 轮初审，将同时派发 11 组。初审已校验 19/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 9.7/16.0 GiB（60.3%），可用 6.35 GiB。在途 0 组，可新增 11 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 30,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 13000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 15 轮初审，将同时派发 20 组。初审已校验 30/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 448 MiB。系统内存估算已用 3.3/16.0 GiB（20.7%），可用 12.70 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 50,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 15300,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 16 轮初审，将同时派发 20 组。初审已校验 50/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 384 MiB。系统内存估算已用 1.1/16.0 GiB（6.6%），可用 14.94 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 70,
+      "issued": 4,
+      "limit": 4,
+      "available_mib": 4200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 17 轮初审，将同时派发 4 组。初审已校验 70/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 694 MiB。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 4 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 74,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 1000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 74/175 批，复评已校验 0/1 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 20 组。系统内存估算已用 15.0/16.0 GiB（93.9%），可用 0.98 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 74,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 12200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 18 轮初审，将同时派发 20 组。初审已校验 74/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 4.1/16.0 GiB（25.5%），可用 11.91 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 94,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 819,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 94/175 批，复评已校验 0/2 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 20 组。系统内存估算已用 15.2/16.0 GiB（95.0%），可用 0.80 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 94,
+      "issued": 11,
+      "limit": 11,
+      "available_mib": 6500,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 19 轮初审，将同时派发 11 组。初审已校验 94/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 9.7/16.0 GiB（60.3%），可用 6.35 GiB。在途 0 组，可新增 11 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 105,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 13000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 20 轮初审，将同时派发 20 组。初审已校验 105/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 448 MiB。系统内存估算已用 3.3/16.0 GiB（20.7%），可用 12.70 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 125,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 15300,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 21 轮初审，将同时派发 20 组。初审已校验 125/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 384 MiB。系统内存估算已用 1.1/16.0 GiB（6.6%），可用 14.94 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 145,
+      "issued": 4,
+      "limit": 4,
+      "available_mib": 4200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 22 轮初审，将同时派发 4 组。初审已校验 145/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 694 MiB。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 4 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 149,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 1000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 149/175 批，复评已校验 0/2 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 20 组。系统内存估算已用 15.0/16.0 GiB（93.9%），可用 0.98 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 149,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 12200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 23 轮初审，将同时派发 20 组。初审已校验 149/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 4.1/16.0 GiB（25.5%），可用 11.91 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "review",
+      "done": 169,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 819,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 169/175 批，复评已校验 0/2 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 20 组。系统内存估算已用 15.2/16.0 GiB（95.0%），可用 0.80 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "review",
+      "done": 169,
+      "issued": 6,
+      "limit": 11,
+      "available_mib": 6500,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 24 轮初审，将同时派发 6 组。初审已校验 169/175 批。当前并发目标 20 组。单组目标上限 128 项，每组预留 512 MiB。系统内存估算已用 9.7/16.0 GiB（60.3%），可用 6.35 GiB。在途 0 组，可新增 11 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "audit",
+      "done": 175,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 13000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 25 轮独立复评，将同时派发 20 组。初审已校验 175/175 批，复评已校验 0/10 批。当前并发目标 20 组。单组目标上限 64 项，每组预留 448 MiB。系统内存估算已用 3.3/16.0 GiB（20.7%），可用 12.70 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "audit",
+      "done": 175,
+      "issued": 20,
+      "limit": 20,
+      "available_mib": 15300,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 26 轮独立复评，将同时派发 20 组。初审已校验 175/175 批，复评已校验 0/10 批。有 1 段未通过，已保留其余有效回执。当前并发目标 20 组。单组目标上限 64 项，每组预留 384 MiB。系统内存估算已用 1.1/16.0 GiB（6.6%），可用 14.94 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "audit",
+      "done": 175,
+      "issued": 4,
+      "limit": 4,
+      "available_mib": 4200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 27 轮独立复评，将同时派发 4 组。初审已校验 175/175 批，复评已校验 3/10 批。当前并发目标 20 组。单组目标上限 64 项，每组预留 694 MiB。系统内存估算已用 11.9/16.0 GiB（74.4%），可用 4.10 GiB。在途 0 组，可新增 4 组，上限 20 组（内存预算限流）。"
+    },
+    {
+      "action": "memory_hold",
+      "phase": "audit",
+      "done": 175,
+      "issued": 0,
+      "limit": 0,
+      "available_mib": 1000,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。初审已校验 175/175 批，复评已校验 4/10 批。已保留进度。暂停派发，30 至 60 秒后用原命令复查。当前并发目标 20 组。系统内存估算已用 15.0/16.0 GiB（93.9%），可用 0.98 GiB。在途 0 组，可新增 0 组，上限 20 组（95% 保护线内余量不足）。"
+    },
+    {
+      "action": "delegate",
+      "phase": "audit",
+      "done": 175,
+      "issued": 6,
+      "limit": 20,
+      "available_mib": 12200,
+      "message": "深度评审，关系计划 26518/26518 对，档位未选 0 对。5000 行，第 28 轮独立复评，将同时派发 6 组。初审已校验 175/175 批，复评已校验 4/10 批。当前并发目标 20 组。单组目标上限 64 项，每组预留 512 MiB。系统内存估算已用 4.1/16.0 GiB（25.5%），可用 11.91 GiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "timing": {
+    "groups_by_phase": {
+      "review_first": 8
+    },
+    "span_s": 0.161,
+    "recorded_elapsed_s": 0.16,
+    "no_outstanding_group_s": 0.0,
+    "gaps": {
+      "n": 0,
+      "p50_s": null,
+      "p90_s": null,
+      "p100_s": null
+    },
+    "dispatch_to_collect": {
+      "n": 8,
+      "p50_s": 0.134,
+      "p90_s": 0.157,
+      "p100_s": 0.157
+    },
+    "marker_to_last_write": {
+      "n": 8,
+      "p50_s": 0.006,
+      "p90_s": 0.007,
+      "p100_s": 0.007
+    },
+    "host_runtime": {
+      "n": 0,
+      "p50_s": null,
+      "p90_s": null,
+      "p100_s": null
+    },
+    "unknown_file_groups": 0,
+    "observed_file_group_s": 0.048,
+    "observed_file_group_s_per_wall_s": 0.3
+  },
+  "phases": {
+    "review": {
+      "segments": 30,
+      "missing": 0,
+      "first_segments": 30,
+      "first_pass": 30,
+      "first_collection_pass_pct": 100.0,
+      "self_pass_pct_for_checked_first": null
+    },
+    "audit": {
+      "first_collection_pass_pct": null,
+      "self_pass_pct_for_checked_first": null
+    }
+  },
+  "worker_checks": {
+    "packets": 8,
+    "checked_packets": 0,
+    "checked_pct": 0.0
+  },
+  "missing": {
+    "groups_with_missing": 0,
+    "whole_groups_missing": 0
+  },
+  "retry_by_trigger": {},
+  "retry_bytes_pct": 0.0,
+  "memory_reasons": {
+    "adaptive": 1
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "phase": "review",
+      "groups": 8,
+      "file_observed": 8,
+      "groups_with_missing": 0,
+      "dispatch_to_collect_span_s": 0.161,
+      "last_two_write_gap_s": 0.0,
+      "after_write_until_last_group_write_slot_s": 0.003
+    }
+  ],
+  "memory": [
+    {
+      "wave": 1,
+      "actual_new": 8,
+      "reason": "adaptive",
+      "active": 0,
+      "used_pct": 65.0,
+      "new_memory_ceiling": {
+        "512": 20,
+        "256": 20,
+        "128": 20
+      }
+    }
+  ]
+}

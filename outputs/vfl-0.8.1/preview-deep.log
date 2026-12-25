@@ -1,0 +1,11 @@
+Scope {"level": "deep", "label": "深度", "full_pairs": 4401, "scheduled_pairs": 4401, "excluded_pairs": 0, "full_pairs_hash": "1db1ccea8e2b33e6629f0aed9d080c5e394cd005f41f3e11acbd338f041544e3", "excluded_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945", "excluded_lanes": {}, "audit": "original"}
+系统内存估算已用 31.9/48.0 GiB（66.4%），可用 16.14 GiB，本次 Python 进程峰值 64.8 MiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。以下按当前可用内存估算。
+固定首轮任务上限的估计，实际运行会按回写速度调整，未包含复评。
+Default native estimate (initial review only) {"auto_profile": true, "packets": 3, "delivery": "sync", "rows": 661, "original_batches": 29, "parallel": 20, "sizing": "medium", "planned_batches": 19, "focus_counts": {"condition": 1380, "values": 1242, "open": 1763, "object": 16}, "context_bytes_saved": 0, "short_packets": false, "unit_cap": 128, "execution_packets": 51, "configured_cap": 20, "waves": 5, "groups": 51, "blocked": 0, "first_wave_groups": 8}
+Confirmed records 676 candidate pairs 4401 retrieval limits 1982
+profile local_jobs pair_jobs total_jobs blocked peak_request_bytes base added extra_pairs waiting_high_risk
+batch-profile-wide 11 62 73 0 24503 73 0 46 0
+glm-200k-8k 7 45 52 0 31224 51 1 46 0
+glm-200k-16k 6 23 29 0 54031 28 1 46 0
+glm-200k-24k 4 15 19 0 76964 19 0 46 0
+glm-200k-32k 3 11 14 0 95598 14 0 45 0

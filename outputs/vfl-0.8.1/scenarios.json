@@ -1,0 +1,80 @@
+{
+  "simulated": true,
+  "synthetic_rows": 661,
+  "first_group_cap": 128,
+  "injected_seconds_per_unit": 18,
+  "second_group_cap": 50,
+  "coverage": {
+    "local": {
+      "blocked": 0,
+      "max_bytes": 45103,
+      "reused": 0,
+      "reviewed": 676,
+      "total": 676
+    },
+    "pair": {
+      "blocked": 0,
+      "max_bytes": 76967,
+      "reused": 0,
+      "reviewed": 4401,
+      "total": 4401
+    }
+  },
+  "pacing": {
+    "recovery_wire": {
+      "full_bytes": 10481,
+      "packets": 1,
+      "sent_bytes": 3495
+    },
+    "rescued": {
+      "checked_copy": 1,
+      "resumed_session": 1
+    },
+    "resumes": {
+      "groups": 1,
+      "segments": 1
+    },
+    "sizing": {
+      "extra_packets": 73,
+      "max_slot_mib": 256,
+      "min_slot_mib": 128,
+      "waves": 9
+    }
+  },
+  "retry_units": 1,
+  "memory_sensitivity": [
+    {
+      "used_pct": 80,
+      "slots_at_cap_10": {
+        "512": 9,
+        "256": 10,
+        "128": 10
+      }
+    },
+    {
+      "used_pct": 85,
+      "slots_at_cap_10": {
+        "512": 6,
+        "256": 10,
+        "128": 10
+      }
+    },
+    {
+      "used_pct": 90,
+      "slots_at_cap_10": {
+        "512": 3,
+        "256": 6,
+        "128": 10
+      }
+    },
+    {
+      "used_pct": 92.6,
+      "slots_at_cap_10": {
+        "512": 1,
+        "256": 3,
+        "128": 6
+      }
+    }
+  ],
+  "all_scheduled_reviewed": true
+}

@@ -1,0 +1,5 @@
+Scope {"level": "light", "label": "轻度", "full_pairs": 4401, "scheduled_pairs": 78, "excluded_pairs": 4323, "full_pairs_hash": "1db1ccea8e2b33e6629f0aed9d080c5e394cd005f41f3e11acbd338f041544e3", "excluded_hash": "6770810ada7cceb3ee6c2bd97dada2c9c9e6ed37bdb87aafdcf802b644e34e93", "excluded_lanes": {"C": 2328, "B": 1877, "B+C": 118}, "audit": "none"}
+系统内存估算已用 31.7/48.0 GiB（66.1%），可用 16.26 GiB，本次 Python 进程峰值 64.7 MiB。在途 0 组，可新增 20 组，上限 20 组（并发上限）。以下按当前可用内存估算。
+固定首轮任务上限的估计，实际运行会按回写速度调整，未包含复评。
+Default native estimate (initial review only) {"auto_profile": true, "packets": 3, "delivery": "sync", "rows": 661, "original_batches": 29, "parallel": 20, "sizing": "medium", "planned_batches": 5, "short_packets": false, "unit_cap": 128, "execution_packets": 8, "configured_cap": 20, "waves": 1, "groups": 8, "blocked": 0, "first_wave_groups": 8}
+Confirmed records 676 candidate pairs 78 retrieval limits 1982

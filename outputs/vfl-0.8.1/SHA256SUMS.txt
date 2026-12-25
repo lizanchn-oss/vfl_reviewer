@@ -1,0 +1,3 @@
+bb482e122309e1796965a100e9c5ac46fba0836569e048d5f6b0665dd8c23a26  vfl-skill-suite-v0.8.1.zip
+2d3c53a0387e902d2760df94236305e57f0f969420aeda666fb32dddfe84fcd1  vfl-skill-suite-v0.8.1-skills-only.zip
+01e65b59628b190f1169c1a15fd20d34aab5b4cc225da0a78ea546d3ebbf4385  vfl-skill-suite-v0.8.1-complete.zip
