@@ -1,0 +1,7 @@
+0efb0f5d1067bcb6c89c8e448a5bcd6fd64036df0925157e74bf74b007af1da3  vfl-skill-suite-v0.8.4.zip
+0b96ed1fb54b989546c426fd225288219dbf4a31515bbf1c03196d6b62c9d4b0  vfl-skill-suite-v0.8.4-skills-only.zip
+8765d7078aa94eb19e9a8520c322d66c33f70847eaea48a23b0ba2cdd7972380  vfl-skill-suite-v0.8.4-complete.zip
+43b31e51fb5cd861bd14c2be35437b1b717b693113ac87b34f6aea6b09f585e0  VFL-0.8.4-Excel-launcher.zip
+48c1117de0e4fdfb60a6ff9dfe97ae6448f2fd2f964a5147c133843d99170b69  VFL-0.8.4-Quickstart-r2.zip
+83c288d2429a8f85ef8411ab9572763f9db269780bc452bd94e2debbd674119f  VFL-0.8.4-Quickstart.zip
+fad83fcc32978ee8799164e2f4f6dff78b577197dea35042fa71e70a26a6a2ae  VFL-0.8.4-Windows-demo.zip

@@ -1,0 +1,32 @@
+PASS YAML vfl-generator
+PASS YAML vfl-reviewer
+PASS YAML vfl-reviser
+PASS YAML vfl-structure-parser
+PASS YAML vfl-workflow
+PASS identical 0.5.30, 0.8.2, 0.8.3 vfl-structure-parser/references/header-baseline.md 7b3c3dd62580cefca3022a3a46174787e763250bba7283ca124b662c286181ca
+PASS identical 0.5.30, 0.8.2, 0.8.3 vfl-workflow/scripts/vfl_data.py 96493895e4e4d840c9088e47e045da93f323bc9219d3f8fe7cb9c24cc787c7c5
+PASS identical 0.5.30, 0.8.2, 0.8.3 vfl-workflow/scripts/vfl_excel.py 79a6d116087108537553676a93801f2b337ba89d7a351c9ea9540489ab2cd814
+PASS identical except version vfl-workflow/scripts/vfl_index.py
+PASS identical except version vfl-workflow/scripts/vfl_recall.py
+PASS identical except version vfl-workflow/scripts/vfl_small.py
+PASS identical except version vfl-workflow/scripts/vfl_levels.py
+PASS identical except version vfl-workflow/scripts/vfl_contract.py
+PASS identical except version vfl-workflow/scripts/vfl_receipts.py
+PASS manifest and CRC vfl-skill-suite-v0.8.3.zip 104
+PASS manifest and CRC vfl-skill-suite-v0.8.3-skills-only.zip 100
+PASS report JSON, XLSX demo/guide/review.html 5 14
+PASS report JSON, XLSX demo/objects/report/review.html 9 20
+PASS report JSON, XLSX demo/levels/medium/native-report/review.html 32 128
+PASS report JSON, XLSX demo/levels/deep/native-report/review.html 32 128
+PASS report JSON, XLSX demo/levels/light/native-report/review.html 16 64
+PASS identical plan 300 light 4 4
+PASS identical plan 661 light 8 8
+PASS identical plan 661 medium 16 16
+PASS identical plan 661 deep 16 16
+PASS identical plan 5000 light 16 16
+PASS packaged navigation and verified sample workbook demo/guide/review.json 16
+PASS packaged navigation and verified sample workbook demo/objects/report/review.json 22
+PASS packaged navigation and verified sample workbook demo/levels/medium/native-report/review.json 194
+PASS packaged navigation and verified sample workbook demo/levels/deep/native-report/review.json 194
+PASS packaged navigation and verified sample workbook demo/levels/light/native-report/review.json 130
+PASS 0.8.2 demo upgraded without review. Same JSON and launcher.

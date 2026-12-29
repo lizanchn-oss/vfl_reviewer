@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="462" viewBox="0 0 1040 462" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">VFL 异步评审时序</title>
+  <desc id="desc">从左往右读。主 Agent 同时派发 A、B、C。B 先完成，Python 验收后主 Agent 派发 D，此时 A、C 仍在运行。最后汇总各组结果。</desc>
+  <defs>
+    <style>
+      text { font: 18px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill:#172332 }
+      .role { font-weight:600 }
+      .sub { font-size:16px;fill:#536271 }
+      .code { font:600 19px "SFMono-Regular",Consolas,monospace }
+      .accent { fill:#075dc6;font-weight:600 }
+      .axis { stroke:#909ca7;stroke-width:1.3;fill:none }
+      .guide { stroke:#c4ced7;stroke-width:1.2;stroke-dasharray:4 5;fill:none }
+      .flow { stroke:#435463;stroke-width:1.65;fill:none }
+      .signal { stroke:#075dc6;stroke-width:2;fill:none }
+      .work { stroke:#233747;stroke-width:4.5;fill:none }
+      .hot { stroke:#075dc6;stroke-width:4.5;fill:none }
+    </style>
+    <marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#435463" d="M0 0 7 3.5 0 7 1.8 3.5Z"/></marker>
+    <marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#075dc6" d="M0 0 7 3.5 0 7 1.8 3.5Z"/></marker>
+    <g id="end"><circle r="5.8" fill="#fff" stroke="#233747" stroke-width="2.8"/></g>
+    <g id="begin"><circle r="6" fill="#233747"/></g>
+  </defs>
+  <rect width="1040" height="462" fill="#fff"/>
+  <text x="18" y="28" class="sub">执行时序</text>
+  <path class="axis" d="M174 22H1018m-9 -5 9 5-9 5"/>
+  <text x="1004" y="46" class="sub" text-anchor="end">时间</text>
+  <path d="M156 49V416M16 165H1022" stroke="#d7dfe6"/>
+  <path class="guide" d="M174 86H1013M174 143H1013M174 222H1013M174 279H1013M174 336H1013M174 393H1013"/>
+  <g class="roles">
+    <text x="18" y="92" class="role">Python 调度器</text>
+    <text x="18" y="149" class="role">主 Agent</text>
+    <text x="18" y="228">子代理 <tspan class="code">A</tspan></text>
+    <text x="18" y="285">子代理 <tspan class="code">B</tspan></text>
+    <text x="18" y="342">子代理 <tspan class="code">C</tspan></text>
+    <text x="18" y="399">子代理 <tspan class="code accent">D</tspan></text>
+  </g>
+  <!-- The first three independent sessions share a dispatch event. -->
+  <path class="flow" d="M181 86H270V136" marker-end="url(#a)"/>
+  <text x="178" y="73">生成任务队列</text>
+  <circle cx="181" cy="86" r="3.6" fill="#435463"/>
+  <circle cx="270" cy="143" r="4" fill="#435463"/>
+  <text x="284" y="132">并行派发</text>
+  <path class="flow" d="M270 147V336H301M270 222H301M270 279H301"/>
+  <path class="flow" d="M280 222H299" marker-end="url(#a)"/>
+  <path class="flow" d="M280 279H299" marker-end="url(#a)"/>
+  <path class="flow" d="M280 336H299" marker-end="url(#a)"/>
+  <!-- Only the handoff from B to D is expanded. -->
+  <path class="signal" d="M495 272V149" marker-end="url(#b)"/>
+  <circle cx="495" cy="143" r="4" fill="#075dc6"/>
+  <path class="signal" d="M495 139V89" marker-end="url(#b)"/>
+  <text x="481" y="132" text-anchor="end" class="accent">B 交回</text>
+  <path class="hot" d="M495 86H631"/>
+  <text x="563" y="73" class="accent" text-anchor="middle">验收 B，取出 D</text>
+  <path class="signal" d="M631 88V137" marker-end="url(#b)"/>
+  <circle cx="631" cy="143" r="4" fill="#075dc6"/>
+  <text x="645" y="132" class="accent">派发 D</text>
+  <path class="signal" d="M631 147V385" marker-end="url(#b)"/>
+  <!-- Gaps in the vertical connectors mark crossings without communication. -->
+  <path d="M495 211V233M631 211V233M631 325V347" stroke="white" stroke-width="6"/>
+  <path class="work" d="M311 222H815M311 279H495M311 336H931"/>
+  <use href="#begin" x="311" y="222"/><use href="#begin" x="311" y="279"/><use href="#begin" x="311" y="336"/>
+  <use href="#end" x="815" y="222"/><use href="#end" x="931" y="336"/>
+  <circle cx="495" cy="279" r="6" fill="white" stroke="#075dc6" stroke-width="3"/>
+  <text x="311" y="209">检查单条记录</text>
+  <text x="311" y="266">比对关联记录</text>
+  <text x="311" y="323">比对关联记录</text>
+  <path class="hot" d="M631 393H880"/>
+  <circle cx="631" cy="393" r="6.2" fill="#075dc6"/>
+  <circle cx="880" cy="393" r="5.8" fill="white" stroke="#075dc6" stroke-width="2.8"/>
+  <text x="645" y="380" class="accent">D 开始，A 和 C 仍在运行</text>
+  <path class="guide" d="M931 329V87"/>
+  <path class="flow" d="M931 86H1013" marker-end="url(#a)"/>
+  <text x="1013" y="73" text-anchor="end">按档复评，生成报告</text>
+  <path d="M16 422H1022" stroke="#d7dfe6"/>
+  <use href="#begin" x="25" y="442"/>
+  <text x="42" y="448" class="sub">开始</text>
+  <use href="#end" x="108" y="442"/>
+  <text x="125" y="448" class="sub">完成</text>
+  <path class="hot" d="M195 442h29"/>
+  <text x="235" y="448" class="sub">异步补位</text>
+  <text x="1018" y="448" text-anchor="end" class="sub">三路并发示意，仅展开 B 组的验收过程</text>
+</svg>

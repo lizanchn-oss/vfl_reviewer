@@ -1,0 +1,13 @@
+interface:
+  display_name: VFL 工作流入口
+  short_description: 按任务协调 VFL 解析、内部与规格评审、有限修订和初稿生成
+  default_prompt: 请使用 $vfl-workflow，根据我提供的资料和目标选择合适的 VFL 工作流程。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="552" viewBox="0 0 1040 552" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">VFL 评审架构</title>
+  <desc id="desc">Python 从 Excel 原表创建只读快照，按两行表头解析特性与测试点，将单条记录和候选关系拆分成任务组。主 Agent 派发给多个独立子代理，Python 逐组验收，按档位安排复评，汇总生成可定位原文的 HTML 报告。</desc>
+  <defs>
+    <style>
+      text {font:18px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill:#172332}
+      .stage {font-weight:600}
+      .note {font-size:16px;fill:#536271}
+      .mono {font:16px "SFMono-Regular",Consolas,"Liberation Mono",monospace;fill:#536271}
+      .name {font:600 19px "SFMono-Regular",Consolas,"Liberation Mono",monospace;fill:#075dc6}
+      .head {font-size:20px;font-weight:600}
+      .axis {fill:none;stroke:#d7dfe6}
+      .route {fill:none;stroke:#435463;stroke-width:1.7;marker-end:url(#arrow)}
+      .wire {fill:none;stroke:#075dc6;stroke-width:1.8}
+      .down {marker-end:url(#blue)}
+      .blue {fill:#075dc6}
+      .ink {fill:none;stroke:#233747;stroke-width:1.8;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#435463" d="M0 0 7 3.5 0 7 1.8 3.5Z"/></marker>
+    <marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#075dc6" d="M0 0 7 3.5 0 7 1.8 3.5Z"/></marker>
+    <g id="sheet" class="ink">
+      <path d="M1 0H17L25 8V30H1ZM17 0V8H25M5 13H21V25H5ZM5 19H21M11 13V25"/>
+    </g>
+    <g id="browser" class="ink">
+      <path d="M0 0H32V25H0ZM0 7H32M4 3.5H6M8 3.5H10M5 12H12V20H5ZM16 12H27M16 16H27M16 20H23"/>
+    </g>
+  </defs>
+  <rect width="1040" height="552" fill="#fff"/>
+  <path class="axis" d="M156 12V540M16 68H1022M16 159H1022M16 243H1022M16 394H590M685 394H1022M16 481H1022"/>
+  <g>
+    <text x="18" y="45" class="stage">输入</text>
+    <text x="18" y="110" class="stage">表头解析</text>
+    <text x="18" y="135" class="note">Python</text>
+    <text x="18" y="196" class="stage">任务拆分</text>
+    <text x="18" y="220" class="note">Python</text>
+    <text x="18" y="319" class="stage">并行评审</text>
+    <text x="18" y="344" class="note">主 Agent 派发</text>
+    <text x="18" y="432" class="stage">验收与汇总</text>
+    <text x="18" y="457" class="note">Python</text>
+    <text x="18" y="522" class="stage">输出</text>
+  </g>
+  <!-- A single workbook keeps its original sheet and cell references. -->
+  <text x="188" y="44" class="mono">DMA-Review.xlsx</text>
+  <use href="#sheet" x="511" y="22"/>
+  <text x="551" y="45" class="head">Excel 原表</text>
+  <text x="714" y="44" class="note">创建只读快照，保留原始坐标</text>
+  <path class="route" d="M590 56V82"/>
+  <g text-anchor="middle">
+    <text x="590" y="105" class="head">核验两行表头，建立父子关系</text>
+    <text x="325" y="137"><tspan class="mono">B / C</tspan>　一级特性</text>
+    <text x="590" y="137"><tspan class="mono">D / E</tspan>　二级特性</text>
+    <text x="855" y="137"><tspan class="mono">F / G</tspan>　测试点</text>
+    <path class="route" d="M590 145V172"/>
+    <text x="590" y="195" class="head">按评审档位和任务量分组</text>
+    <text x="590" y="222" class="note">单条记录检查　 /　 关联记录比对</text>
+  </g>
+  <!-- Independent sessions fan out from the host, each with its own context. -->
+  <path class="wire" d="M590 232V270H287V280M590 270H893V280"/>
+  <circle class="blue" cx="590" cy="270" r="4"/>
+  <path class="wire down" d="M287 279V293"/>
+  <path class="wire down" d="M590 270V293"/>
+  <path class="wire down" d="M893 279V293"/>
+  <text x="605" y="263" class="note blue">分组并行</text>
+  <g text-anchor="middle">
+    <text x="287" y="319" class="name">Subagent A</text>
+    <text x="590" y="319" class="name">Subagent B</text>
+    <text x="893" y="319" class="name">Subagent C</text>
+    <text x="287" y="346">检查单条描述中的错误</text>
+    <text x="590" y="346">比对同一条件下的预期</text>
+    <text x="893" y="346">比对跨分支测试点</text>
+  </g>
+  <path class="wire" d="M287 360V378H893V360M590 360V378"/>
+  <circle class="blue" cx="590" cy="378" r="4"/>
+  <path class="wire down" d="M590 378V407"/>
+  <text x="605" y="399" class="note blue" stroke="#fff" stroke-width="6" paint-order="stroke">逐组返回</text>
+  <g text-anchor="middle">
+    <text x="590" y="432" class="head">校验回执与覆盖率</text>
+    <text x="590" y="457" class="note">保留已验收结果，按档位安排独立复评</text>
+  </g>
+  <path class="route" d="M590 467V494"/>
+  <text x="188" y="522" class="mono">review.html</text>
+  <use href="#browser" x="490" y="503"/>
+  <text x="536" y="523" class="head">HTML 评审报告</text>
+  <text x="714" y="522" class="note">分类筛选 · 原文对照 · 坐标定位</text>
+</svg>

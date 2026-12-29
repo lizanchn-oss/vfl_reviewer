@@ -1,0 +1,5 @@
+PASS offline Chrome, categories, literal highlights, G4/G39, source switch, Esc, parent E3, search, keys, note, done, reload, JSON export, mobile width.
+PASS 661 rows light
+PASS 661 rows medium
+PASS 661 rows deep
+PASS packaged launcher and real Chrome on loopback, simulated Excel. G4 open, G39 reuse, snapshot, G8 refusal (expected HTTP 409), stop and offline fallback.

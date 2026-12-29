@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VFL 0.8.4 ｜ Windows 上从网页定位到 Microsoft Excel</title><style>
+:root{font:16px/1.78 system-ui,"Microsoft YaHei","PingFang SC",sans-serif;color:#172332;background:#fff}
+*{box-sizing:border-box}body{max-width:1040px;margin:auto;padding:38px 40px 68px;overflow-wrap:anywhere}
+header{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #d7dfe6;padding-bottom:12px;font-size:14px;color:#536271}
+h1,h2,h3{font-weight:650;line-height:1.38;letter-spacing:-.015em}h1{font-size:30px;margin:24px 0 14px}
+h2{font-size:22px;margin:36px 0 12px}h3{font-size:18px;margin:28px 0 12px}
+a{color:#075dc6;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#123968}
+p,ol,ul{margin:10px 0}ol,ul{padding-left:1.55em}li+li{margin-top:4px}
+blockquote{margin:14px 0;padding:1px 18px;border-left:3px solid #075dc6;background:#f1f6fc}
+code,pre{font: .94em/1.65 Consolas,"SFMono-Regular",monospace;background:#f1f4f7}code{padding:2px 4px}pre{padding:12px;overflow:auto}pre code{padding:0}
+img{display:block;width:100%;height:auto;margin:18px 0}img[src$="report-preview.png"]{border:1px solid #d7dfe6}
+.table{overflow-x:auto;margin:14px 0}table{width:100%;border-collapse:collapse;font-size:15px;min-width:600px}
+td,th{text-align:left;padding:8px 12px;border-bottom:1px solid #d7dfe6}th{background:#f1f4f7}th,td:first-child{white-space:nowrap}
+hr{border:0;border-top:1px solid #d7dfe6;margin:30px 0 16px}
+@media(max-width:650px){body{padding:16px;font-size:15px}h1{font-size:25px}h2{font-size:20px}header{font-size:13px}}
+@media print{header{display:none}body{padding:0}h2,h3{break-after:avoid}img,table{break-inside:avoid}}</style></head><body><header><a href="../README.html">← 快速上手</a><span>VFL Review 0.8.4</span></header><main><h1>VFL 0.8.4 ｜ Windows 上从网页定位到 Microsoft Excel</h1>
+<h2>评审完成后</h2>
+<p>在 Windows 本机桌面用 CodeAgent 或 OpenCode 原生评审完成后，默认自动打开浏览器。评审完成的判断沿用原有 finished 状态。查看报告不会启动 Excel。首次点击绿色坐标后，才会连接 Microsoft Excel 并尝试定位。原表已打开时使用当前内存中的内容。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>主窗口反馈</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>页面已加载</td>
+<td>网页完成初始化并已确认，尚未检查 Excel 的实时窗口</td>
+</tr>
+<tr>
+<td>已请求打开</td>
+<td>服务已就绪，浏览器请求已发出，短时间内没有收到网页确认。避免重复弹窗</td>
+</tr>
+<tr>
+<td>离线 HTML</td>
+<td>请求打开静态文件，点击坐标查看快照</td>
+</tr>
+<tr>
+<td>手动查看</td>
+<td>请用交付的路径打开报告，必要时在本机手动启动</td>
+</tr>
+</tbody></table></div>
+<p>使用 --open-report auto、offline 或 never 控制自动增强、只开快照或不打开。CodeAgent 和 OpenCode 原生入口默认 auto。脚本记住首次运行的设置。VFL_OPEN_REPORT=never 可强制静默。首次自动打开状态写入 RUN/report-open.json，不含会话地址。该记录是启动时的结果，不代表当前仍在运行。重复调用不会自动开启第二个服务。</p>
+<p>后台运行只使用已安装的 Python 技能代码，不执行工作簿、模型回复或报告目录里的启动命令。启动时核对报告和原文件，服务准备默认最多等待 12 秒，浏览器确认约 4 秒。服务无法启动、Excel 未注册、版本校验失败或没有可定位的问题时尝试打开离线 HTML。若定位在页面加载后失联，再点坐标可查看快照。人工停止或超时不关闭 Excel。宿主可能限制后台进程或浏览器，远程 Agent 不能直接打开另一台电脑的桌面。</p>
+<p>源表在评审期间保存变更仍受原有版本门禁约束，可能要求新建 RUN。本版仅在已完成评审的报告打开阶段处理绑定失败，不会绕过评审校验。</p>
+<h2>手动重开或在另一台电脑使用</h2>
+<ol>
+<li>将可信的报告目录解压到本机。在 Windows 上使用桌面版 Microsoft Excel、浏览器和 Python 3.10 或更新版。评审机已有 Python 时无需再装库。启动器用 py -3 或 python，无需注册协议、管理员权限、Excel 插件或 VBA。</li>
+<li>在 report 目录双击 <strong>Open-VFL.cmd</strong>，保留命令窗口。核对窗口中绑定的原表路径。浏览器未自动打开时，可打开窗口显示的本机地址。请勿转发该地址。</li>
+<li>网页上方出现 <strong>Excel 直达</strong> 后，点击问题下的绿色坐标。首次会按需打开工作簿，随后复用。矛盾两端可以来回点。“网页对照”可随时查看评审当时的快照。如果 Windows 未将 Excel 切到前台，按 Alt+Tab 查看。</li>
+<li>核对记录如需保留，请先在网页导出。随机端口使不同会话可能无法共享浏览器存储。点“停止定位”或在命令窗口按 Ctrl+C。默认空闲 60 分钟停止，本动作不会保存或退出 Excel。</li>
+</ol>
+<p>直接双击 review.html 仍为离线快照。若公司限制运行脚本或本机端口，请沿用离线查看，不需要放宽安全策略。原表及报告可能有敏感内容，只使用可信文件。服务只监听 127.0.0.1 的随机端口，按会话和来源限制请求。网页只可请求本报告允许的工作表和坐标，无法传入目录、文件名或命令。</p>
+<h2>已有 0.8.2 或 0.8.3 报告、文件搬家和版本检查</h2>
+<ul>
+<li>只有旧报告时，将独立启动包里的 Open-VFL.cmd 和 VFL-Excel.pyz 放到旧 review.json 旁边，不覆盖原 HTML。运行时读取 JSON 生成增强页面，无需重新评审。需有原始来源摘要和坐标证据。仅有 HTML 或缺少来源时不能安全绑定。</li>
+<li>原 Excel 从评审机移到 Windows 时，直接将原 xlsx 或 xlsm 拖到 Open-VFL.cmd 上。也可在报告目录使用下方命令。默认比对原始文件 SHA-256。请选择实际工作副本，不要选 RUN 的 source 快照。仅支持本地磁盘，暂不支持远程共享、网页 Excel、WPS 或旧式宏表。</li>
+<li>原表已在 Excel 中修改但未保存时，保持工作簿打开即可。若已保存新版本，校验可能拒绝。仅在人工确认是该原表的新版本后，在下列命令后追加空格和 --allow-updated。此选项仍检查实时内容。行号有偏移时，网页上的坐标始终表示评审时的位置，实际跳转位置看顶部状态。</li>
+</ul>
+<pre><code class="language-bat">py -3 -I -S -B -X utf8 VFL-Excel.pyz --workbook &quot;D:\VFL\我的模块.xlsx&quot;
+</code></pre>
+<h2>保护正在使用的工作簿</h2>
+<ul>
+<li>通过完整路径识别已打开的原表。若尚未打开，优先使用唯一可用的可见 Excel 实例，无可见实例时启动 Excel。打开时禁止更新外部链接，临时禁用自动化宏。请只打开可信 VFL。</li>
+<li>定位读取当前 Excel 内容，改变活动工作簿、工作表、选区、前台和滚动位置。不会提交正在编辑的单元格，不会写单元格、保存、重载、关闭工作簿或退出 Excel。打开与定位过程中临时关闭 Excel 事件并在操作结束时恢复原设置。存在特殊插件、受保护视图或企业限制时请先做下方试验。</li>
+<li>原坐标内容不一致时，用 B/C、D/E 或 F/G 这一对定位。原编号和正文能唯一匹配时跟随新行。若同一行编号仍唯一而正文已变，会提示正文已改。无法判断、工作表使用范围超过 10 万行且原位置已变、目标被筛选或隐藏时拒绝跳转。完全相同的重复行保留原坐标语义，请结合上下文核对。</li>
+<li>若正编辑、复制、弹出对话框或出现同名冲突，请处理后重试。多实例时如无法确认目标，请先手动打开目标工作簿。不会代替用户取消操作或更改筛选条件。工作簿已关闭且磁盘内容变动时，请重新启动并核实文件。</li>
+</ul>
+<h2>首次在公司电脑验收</h2>
+<p>使用随附的 DMA 合成演示包，先完整解压。不要用生产文件做破坏性试验。</p>
+<ol>
+<li>Excel 未启动时，在演示目录双击 Check-Auto.cmd 测试后台启动，确认网页打开但 Excel 仍未启动。手动重开可用 Open-VFL.cmd。点第一条矛盾的 G4，核对 Excel 当前文件、工作表和名称框。再点 G39，应在同一工作簿中切换。</li>
+<li>在样例 H20 输入任意备注并回车，保持未保存。重复点 G4 和 G39，核对没有第二份工作簿、备注仍在且仍未保存。再修改 G4 正文并回车，重新点击，检查新正文未被覆盖。</li>
+<li>在 G39 上方插入一行，验证旧 G39 能定位到 G40 并提示。测试单元格编辑中、筛选隐藏、同名文件冲突时的拒绝与网页对照。</li>
+<li>点击停止定位，确认 Excel 与尚未保存的改动仍在。自行决定是否保存样例。若企业策略不支持该模式，保留原有离线入口。</li>
+</ol>
+<p>演示目录的 Check-Auto.cmd 调用独立启动器的 --auto 桌面检查。每次手动试验前请先停止上次的服务。用真实 Agent 试运行时，核对主窗口已返回、页面在 Agent 命令返回后仍可使用，确认没有额外命令窗口。若本机双击演示正常而 Agent 中断开，请核实宿主的后台进程策略。</p>
+<h2>Windows 桌面实机验收补充</h2>
+<ul>
+<li>首先完整解压 Windows 演示包。Check-Auto.cmd 使用合成报告测试与正式流程相同的后台启动与浏览器确认。业务评审不需要此步骤。主入口 Open-VFL.cmd 保留前台窗口，供企业策略不允许后台保活时使用。</li>
+<li>如需单独验证 Excel 桌面接口，可在演示目录执行下列命令。仅接受随包的未改动 DMA-Review.xlsx。测试尝试打开或复用此工作簿，执行 G4、G39、G4，检查复用、实际坐标和磁盘摘要。不会关闭 Excel。请按上文另行核对未保存内容。</li>
+<li>公司 Agent 如运行在远程终端，请在能看到桌面的同一 Windows 会话下做联动试验。不同版本的企业安全策略可能不同。无需更改系统权限或注册后台服务。</li>
+</ul>
+<pre><code class="language-bat">py -3 -I -S -B -X utf8 check_windows_084.py
+</code></pre>
+</main></body></html>
