@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "whole-candidate-ledger-input/1",
+  "title": "Whole Candidate Ledger Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "candidates"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "whole-candidate-ledger-input/1"
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "candidate_key",
+          "signal",
+          "record_keys",
+          "trigger"
+        ],
+        "properties": {
+          "candidate_key": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "signal": {
+            "enum": [
+              "possible_duplicate",
+              "possible_conflict",
+              "scope_mismatch",
+              "id_reuse",
+              "historical_remnant",
+              "text_anomaly",
+              "structural_risk",
+              "other"
+            ]
+          },
+          "record_keys": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "trigger": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "candidate_key",
+          "signal",
+          "record_keys",
+          "trigger"
+        ],
+        "properties": {
+          "candidate_key": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "signal": {
+            "enum": [
+              "possible_duplicate",
+              "possible_conflict",
+              "scope_mismatch",
+              "id_reuse",
+              "historical_remnant",
+              "text_anomaly",
+              "structural_risk",
+              "other"
+            ]
+          },
+          "record_keys": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "trigger": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        }
+      }
+    }
+  }
+}

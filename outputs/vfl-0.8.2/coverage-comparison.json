@@ -1,0 +1,84 @@
+{
+  "headers": {
+    "vfl-structure-parser/references/header-baseline.md": "7b3c3dd62580cefca3022a3a46174787e763250bba7283ca124b662c286181ca",
+    "vfl-workflow/scripts/vfl_data.py": "96493895e4e4d840c9088e47e045da93f323bc9219d3f8fe7cb9c24cc787c7c5",
+    "vfl-workflow/scripts/vfl_excel.py": "79a6d116087108537553676a93801f2b337ba89d7a351c9ea9540489ab2cd814"
+  },
+  "tests": [
+    {
+      "rows": 300,
+      "mode": "light",
+      "equal": {
+        "source_sha256": "3e68b99bf211af751ba07ce2fa99f8e8c20a61918231a07a86d61f3e0c0cef2b",
+        "base_hash": "0f515be64c468456b0f4b88af7f1baff4c3017b2e27a1ab80e572efa06321572",
+        "pair_hash": "27f94577c083e1062084acc9c906c489f7576466ae962ec3cf60b48746e6b516",
+        "all_unit_hash": "2633ffe9e8704f7701ac87e61cf57f6d6aa450cfa42ed254351bd4484ea97498",
+        "audit_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "findings": 7,
+        "scheduled_goals": 14
+      },
+      "v081_start": 4,
+      "v082_start": 4
+    },
+    {
+      "rows": 661,
+      "mode": "light",
+      "equal": {
+        "source_sha256": "aad0e39c08cf78aab8b79c2a8da9679b1aacb7315d56138d9c5e71f17de4f343",
+        "base_hash": "6824d2db5cb19a9cf47c1ea515373d025bbf61100320028281f6ea2174049ef8",
+        "pair_hash": "bf2500e4c237178cd369491ca107a0f5ca2febd54eadccd3ee8a536d6fc98071",
+        "all_unit_hash": "2e49ccb09096118293e00cb58b36e8f81b0b42f33c4e576b54ff66e2dc13907b",
+        "audit_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "findings": 16,
+        "scheduled_goals": 19
+      },
+      "v081_start": 8,
+      "v082_start": 8
+    },
+    {
+      "rows": 661,
+      "mode": "medium",
+      "equal": {
+        "source_sha256": "aad0e39c08cf78aab8b79c2a8da9679b1aacb7315d56138d9c5e71f17de4f343",
+        "base_hash": "6824d2db5cb19a9cf47c1ea515373d025bbf61100320028281f6ea2174049ef8",
+        "pair_hash": "f69d6654b10c2e3b45111d9fd59634fd7a79a10582f2ef472d25a94e2b3dfb09",
+        "all_unit_hash": "17a66e8a246d58aeb8935305d0c2e99664062800e98ab9efbb6a97273cac9021",
+        "audit_hash": "16de282a02d2689c9bcbff9520b099ffb785bad40003e6c779a20fe3bab70e56",
+        "findings": 32,
+        "scheduled_goals": 32
+      },
+      "v081_start": 8,
+      "v082_start": 16
+    },
+    {
+      "rows": 661,
+      "mode": "deep",
+      "equal": {
+        "source_sha256": "aad0e39c08cf78aab8b79c2a8da9679b1aacb7315d56138d9c5e71f17de4f343",
+        "base_hash": "6824d2db5cb19a9cf47c1ea515373d025bbf61100320028281f6ea2174049ef8",
+        "pair_hash": "f6aa7c5346f69471b5bef7f9da3b176edf0715e2b705c438783d355b5df0f6d8",
+        "all_unit_hash": "d3a7d3ac32d9387e8de5cb7e645c4c72c877eeb12f6fc6229713bd51fe7d9ec4",
+        "audit_hash": "d18e144a2317c6a4a1e31f09bcaeaeeae5b6e942cd4f08d6250a7b9576f37349",
+        "findings": 32,
+        "scheduled_goals": 32
+      },
+      "v081_start": 8,
+      "v082_start": 16
+    },
+    {
+      "rows": 5000,
+      "mode": "light",
+      "equal": {
+        "source_sha256": "94e42a7d13df446843db6875033ce5a552cfbe567f163acebe5b28b7671915e5",
+        "base_hash": "639f345559b8a2dc8c0a89854d8c94a18ae0b722a2336e6e74a1df9e00fb691a",
+        "pair_hash": "bb50701555c6e1658bbf3a500b40cc00fb9432fd8930f35fec54163533aa0405",
+        "all_unit_hash": "ca122eed38716be36552d46c6dbf75f513045b1c351b9680c476a1db1865d371",
+        "audit_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "findings": 124,
+        "scheduled_goals": 248
+      },
+      "v081_start": 8,
+      "v082_start": 16
+    }
+  ]
+}

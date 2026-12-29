@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "whole-findings-persist-input/1",
+  "title": "Whole Findings Identity Persistence Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "record_identity"],
+  "properties": {
+    "schema_version": {"const": "whole-findings-persist-input/1"},
+    "record_identity": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["raw_id", "role", "parent_key", "source_refs"],
+        "properties": {
+          "raw_id": {},
+          "role": {},
+          "parent_key": {},
+          "source_refs": {"type": ["object", "array", "null"]}
+        }
+      }
+    }
+  }
+}
